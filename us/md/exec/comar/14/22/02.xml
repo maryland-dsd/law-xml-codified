@@ -114,6 +114,7 @@
     <page layout="landscape"/>
     <annotations>
       <annotation app="2026-12-01" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-141-F" target-path="14|22|02|.01" type="History" display="false"/>
+      <annotation app="2026-12-02" doc="Editor Action 2026-12-02" eff="2026-12-02" path="" target-path="14|22|02|.01" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -5652,7 +5653,7 @@
             <td>207-4</td>
             <td><strong>Identity Fraud</strong><br/>Use an interactive computer service to disclose personal identifying information of an individual in order to annoy, threaten, embarrass, or harass; use personal identifying information of an individual in order to cause harm</td>
             <td>1-1363</td>
-            <td>CR, §8-301(b-1), (b-2))<br/>CR, §8-301(g)(4)<br/>(penalty)</td>
+            <td>CR, §8-301(b-1), (b-2)<br/>CR, §8-301(g)(4)<br/>(penalty)</td>
             <td data-text-align="center">Misd.</td>
             <td data-text-align="center">1Y</td>
             <td/>
@@ -7377,7 +7378,7 @@
             <td/>
             <td data-text-align="center">Person</td>
             <td data-text-align="center">IV</td>
-            <td>286-1</td>
+            <td/>
           </tr>
           <tr>
             <td>286-2</td>
@@ -7389,7 +7390,7 @@
             <td/>
             <td data-text-align="center">Person</td>
             <td data-text-align="center">IV</td>
-            <td>286-2</td>
+            <td/>
           </tr>
           <tr>
             <td>287</td>
@@ -7622,7 +7623,7 @@
             <td/>
             <td data-text-align="center">Property</td>
             <td data-text-align="center">IV</td>
-            <td>301-3</td>
+            <td/>
           </tr>
           <tr>
             <td>302</td>
@@ -10320,6 +10321,7 @@
       <annotation app="2026-01-01" doc="Maryland Register, Volume 52, Issue 25" eff="2025-12-22" path="regulations|final|25-220-F" target-path="14|22|02|.02" type="History" display="false"/>
       <annotation app="2026-07-06" doc="Maryland Register, Volume 53, Issue 13" eff="2026-07-06" path="regulations|final|26-048-F" target-path="14|22|02|.02" type="History" display="false"/>
       <annotation app="2026-12-01" doc="Maryland Register, Volume 53, Issue 23" eff="2026-11-23" path="regulations|final|26-141-F" target-path="14|22|02|.02" type="History" display="false"/>
+      <annotation app="2026-12-02" doc="Editor Action 2026-12-02" eff="2026-12-02" path="" target-path="14|22|02|.02" type="History" display="false"/>
     </annotations>
   </section>
   <annotations>
