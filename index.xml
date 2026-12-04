@@ -44,7 +44,7 @@
     <history-start>2025-08-18</history-start>
     <build xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform">
       <repositories>
-        <repository name="maryland-dsd/law-xml" commit="2b341a5e3dc80233f3d32a4a08a6ffbc96090aba"/>
+        <repository name="maryland-dsd/law-xml" commit="e0699983a9253c02b09d01b4c18c9879cb7b413f"/>
       </repositories>
       <platform version="2.24.1" reproducible="true"/>
       <build-date>2026-12-04</build-date>
