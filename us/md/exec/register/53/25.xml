@@ -15,7 +15,7 @@
     <container name="final">
       <container>
         <num>26-180-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|10|13|.15" codified:doc="Code of Maryland Regulations" codified:path="10|10|13|.15" codified:citation="10.10.13.15" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|10|13|.15" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="10|10|13|.15">
           <section>
             <prefix>Regulation</prefix>
             <num>.15</num>
@@ -82,7 +82,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="10|10|13|annos">
+        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="10|10|13|annos" codified:replace-or-insert-action="replace">
           <annotations>
             <annotation managed="false" type="Authority" dest="container">Health-General Article, §§13-101—13-103, 13-108—13-112, 13-601—13-605, 17-201—17-206, 17-210,<br/>17-211, 17-215, and 17-216, Annotated Code of Maryland</annotation>
             <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
@@ -113,7 +113,7 @@
       </container>
       <container>
         <num>26-128-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|23" codified:doc="Code of Maryland Regulations" codified:path="10|29|23|.01|annos" codified:citation="10.29.23.01" codified:display="New">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|23" codified:replace-or-insert-action="insert" codified:doc="Code of Maryland Regulations" codified:path="10|29|23|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>23</num>
@@ -391,7 +391,7 @@
             </annotations>
           </container>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|24" codified:doc="Code of Maryland Regulations" codified:path="10|29|24|.01|annos" codified:citation="10.29.24.01" codified:display="New">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|24" codified:replace-or-insert-action="insert" codified:doc="Code of Maryland Regulations" codified:path="10|29|24|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>24</num>
@@ -1222,7 +1222,7 @@
             </annotations>
           </container>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|25" codified:doc="Code of Maryland Regulations" codified:path="10|29|25|.01|annos" codified:citation="10.29.25.01" codified:display="New">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|25" codified:replace-or-insert-action="insert" codified:doc="Code of Maryland Regulations" codified:path="10|29|25|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>25</num>
@@ -2301,7 +2301,7 @@
             </annotations>
           </container>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|26" codified:doc="Code of Maryland Regulations" codified:path="10|29|26|.01|annos" codified:citation="10.29.26.01" codified:display="New">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|26" codified:replace-or-insert-action="insert" codified:doc="Code of Maryland Regulations" codified:path="10|29|26|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>26</num>
@@ -2694,7 +2694,7 @@
             </annotations>
           </container>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|27" codified:doc="Code of Maryland Regulations" codified:path="10|29|27|.01|annos" codified:citation="10.29.27.01" codified:display="New">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="10|29|27" codified:replace-or-insert-action="insert" codified:doc="Code of Maryland Regulations" codified:path="10|29|27|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>27</num>
@@ -2807,7 +2807,7 @@
       </container>
       <container>
         <num>26-115-E-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.11" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.11" codified:citation="11.02.03.11" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.11" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.11">
           <section>
             <prefix>Regulation</prefix>
             <num>.11</num>
@@ -2826,7 +2826,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.19" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.19" codified:citation="11.02.03.19" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.19" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.19">
           <section cache:ref-path="11|02|03|.19">
             <prefix>Regulation</prefix>
             <num>.19</num>
@@ -3489,7 +3489,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.20" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.20" codified:citation="11.02.03.20" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.20" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.20">
           <section>
             <prefix>Regulation</prefix>
             <num>.20</num>
@@ -3568,7 +3568,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.21" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.21" codified:citation="11.02.03.21" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|02|03|.21" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="11|02|03|.21">
           <section>
             <prefix>Regulation</prefix>
             <num>.21</num>
@@ -3651,7 +3651,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="11|02|03|annos">
+        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="11|02|03|annos" codified:replace-or-insert-action="replace">
           <annotations>
             <annotation managed="false" type="Authority" dest="container">State Personnel and Pensions Article, §§<cite doc="Md. Code" path="gsp|9-1106">9-1106</cite> and <cite doc="Md. Code" path="gsp|9-1108">9-1108</cite>;<br/>Transportation Article, §§<cite doc="Md. Code" path="gtr|2-102">2-102</cite> and <cite doc="Md. Code" path="gtr|2-103">2-103</cite>.4; Annotated Code of Maryland</annotation>
             <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1993-01-18">Effective date: January 18, 1993 (20:1 Md. R. 27)</annotation>
@@ -3691,7 +3691,7 @@
       </container>
       <container>
         <num>26-168-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|17|13|.02" codified:doc="Code of Maryland Regulations" codified:path="11|17|13|.02" codified:citation="11.17.13.02" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="11|17|13|.02" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="11|17|13|.02">
           <section>
             <prefix>Regulation</prefix>
             <num>.02</num>
@@ -4086,7 +4086,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="11|17|13|annos">
+        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="11|17|13|annos" codified:replace-or-insert-action="replace">
           <annotations>
             <annotation managed="false" type="Authority" dest="container">Transportation Article, §§<cite doc="Md. Code" path="gtr|12-104">12-104</cite>(b) and <cite doc="Md. Code" path="gtr|16-402">16-402</cite>, Annotated Code of Maryland</annotation>
             <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1989-02-06">Effective date: February 6, 1989 (16:2 Md. R. 161)</annotation>
@@ -4097,7 +4097,7 @@
       </container>
       <container>
         <num>26-076-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="14|01|07" codified:doc="Code of Maryland Regulations" codified:path="14|01|07|.01|annos" codified:citation="14.01.07.01" codified:display="New">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="14|01|07" codified:replace-or-insert-action="insert" codified:doc="Code of Maryland Regulations" codified:path="14|01|07|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>07</num>
@@ -4110,7 +4110,7 @@
       </container>
       <container>
         <num>26-090-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="14|01|07" codified:doc="Code of Maryland Regulations" codified:path="14|01|07|.01|annos" codified:citation="14.01.07.01" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="14|01|07" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="14|01|07|.01|annos">
           <container>
             <prefix>Chapter</prefix>
             <num>07</num>
@@ -4322,7 +4322,7 @@
       </container>
       <container>
         <num>25-191-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.02" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.02" codified:citation="15.05.01.02" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.02" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.02">
           <section cache:ref-path="15|05|01|.02">
             <prefix>Regulation</prefix>
             <num>.02</num>
@@ -4497,7 +4497,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.04" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.04" codified:citation="15.05.01.04" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.04" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.04">
           <section cache:ref-path="15|05|01|.04">
             <prefix>Regulation</prefix>
             <num>.04</num>
@@ -4636,7 +4636,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.07" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.07" codified:citation="15.05.01.07" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.07" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.07">
           <section cache:ref-path="15|05|01|.07">
             <prefix>Regulation</prefix>
             <num>.07</num>
@@ -4775,7 +4775,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.08" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.08" codified:citation="15.05.01.08" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.08" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.08">
           <section cache:ref-path="15|05|01|.08">
             <prefix>Regulation</prefix>
             <num>.08</num>
@@ -5250,7 +5250,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.09" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.09" codified:citation="15.05.01.09" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.09" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.09">
           <section>
             <prefix>Regulation</prefix>
             <num>.09</num>
@@ -5281,7 +5281,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.12" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.12" codified:citation="15.05.01.12" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.12" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.12">
           <section>
             <prefix>Regulation</prefix>
             <num>.12</num>
@@ -5341,7 +5341,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.13" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.13" codified:citation="15.05.01.13" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="15|05|01|.13" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="15|05|01|.13">
           <section cache:ref-path="15|05|01|.13">
             <prefix>Regulation</prefix>
             <num>.13</num>
@@ -5428,7 +5428,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="15|05|01|annos">
+        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="15|05|01|annos" codified:replace-or-insert-action="replace">
           <annotations>
             <annotation managed="false" type="Authority" dest="container">Agriculture Article, §§<cite doc="Md. Code" path="gag|2-103">2-103</cite>, <cite doc="Md. Code" path="gag|5-104">5-104</cite>, <cite doc="Md. Code" path="gag|5-105">5-105</cite>, <cite doc="Md. Code" path="gag|5-106">5-106</cite>, <cite doc="Md. Code" path="gag|5-204">5-204</cite>, <cite doc="Md. Code" path="gag|5-207">5-207</cite>, and <cite doc="Md. Code" path="gag|5-210">5-210</cite>.2, Annotated Code of Maryland; Ch.598, §11, Acts of 2018</annotation>
             <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1970-03-01">Effective date: March 1, 1970</annotation>
@@ -5489,7 +5489,7 @@
       </container>
       <container>
         <num>26-174-F</num>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="36|07|01|.01" codified:doc="Code of Maryland Regulations" codified:path="36|07|01|.01" codified:citation="36.07.01.01" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="36|07|01|.01" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="36|07|01|.01">
           <section cache:ref-path="36|07|01|.01">
             <prefix>Regulation</prefix>
             <num>.01</num>
@@ -5564,7 +5564,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="36|07|01|.03" codified:doc="Code of Maryland Regulations" codified:path="36|07|01|.03" codified:citation="36.07.01.03" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="36|07|01|.03" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="36|07|01|.03">
           <section cache:ref-path="36|07|01|.03">
             <prefix>Regulation</prefix>
             <num>.03</num>
@@ -5639,7 +5639,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="36|07|01|annos">
+        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="36|07|01|annos" codified:replace-or-insert-action="replace">
           <annotations>
             <annotation managed="false" type="Authority" dest="container">Criminal Law Article, §§<cite doc="Md. Code" path="gcr|12-301">12-301</cite>.<cite doc="Md. Code" path="gcr|1">1</cite> and <cite doc="Md. Code" path="gcr|12-308">12-308</cite>; <cite doc="Md. Code" path="gsg|9-110">State Government Article, §9-110</cite>; Annotated Code of Maryland; Ch. 603, §6, <br/>Acts of 2012; Ch. 10, §23, Acts of 2018</annotation>
             <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
@@ -5651,7 +5651,7 @@
             <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|01|.03|D." doc="Code of Maryland Regulations">Regulation .03D</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
           </annotations>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="36|07|06|.08" codified:doc="Code of Maryland Regulations" codified:path="36|07|06|.08" codified:citation="36.07.06.08" codified:display="Amend">
+        <codify:replace-or-insert history="false" doc="Code of Maryland Regulations" path="36|07|06|.08" codified:replace-or-insert-action="replace" codified:doc="Code of Maryland Regulations" codified:path="36|07|06|.08">
           <section cache:ref-path="36|07|06|.08">
             <prefix>Regulation</prefix>
             <num>.08</num>
@@ -5874,7 +5874,7 @@
             </para>
           </section>
         </codify:replace-or-insert>
-        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="36|07|06|annos">
+        <codify:replace-or-insert history="none" doc="Code of Maryland Regulations" path="36|07|06|annos" codified:replace-or-insert-action="replace">
           <annotations>
             <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="gsg|9-110">State Government Article, §9-110</cite>; Criminal Law Article, §§<cite doc="Md. Code" path="gcr|12-301">12-301</cite>.<cite doc="Md. Code" path="gcr|1">1</cite> and <cite doc="Md. Code" path="gcr|12-308">12-308</cite>; Annotated Code of Maryland</annotation>
             <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
