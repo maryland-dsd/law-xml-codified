@@ -343,10 +343,10 @@
     <heading>Adjudicatory Hearings.</heading>
     <para>
       <num>A.</num>
-      <text>Not less than 7 days before conducting an adjudicatory hearing, the Commission, through its Executive Director, shall send a written notice to the individual who is the subject of the hearing which shall contain:</text>
+      <text>Not less than 7 days before conducting an adjudicatory hearing, the Commission, through its Executive Director, shall send a written notice to the individual who is the subject of the hearing that shall contain:</text>
       <para>
         <num>(1)</num>
-        <text>The date, time, place, and nature of the hearing;</text>
+        <text>The date, time, location, and nature of the hearing;</text>
       </para>
       <para>
         <num>(2)</num>
@@ -415,7 +415,7 @@
     </para>
     <para>
       <num>D.</num>
-      <text>The Commission shall provide for the making of an official record of the hearing, which shall include testimony and exhibits, but, unless required for purposes of rehearing or court review, a transcription of the testimony may not be required.</text>
+      <text>The Commission shall provide for the making of an official record of the hearing, which shall include testimony and exhibits.  Unless required for purposes of rehearing as provided in <cite path="09|10|04|.06|G.|(2)">§G(2) of this regulation</cite>, or court review, a transcription of the testimony may not be required.</text>
     </para>
     <para>
       <num>E.</num>
@@ -438,7 +438,7 @@
       </para>
       <para>
         <num>(5)</num>
-        <text>Produce testimony and evidence relevant to the issues involved.</text>
+        <text>Produce evidence relevant to the issues involved.</text>
       </para>
     </para>
     <para>
@@ -450,7 +450,7 @@
       </para>
       <para>
         <num>(2)</num>
-        <text>Except in the proper exercise of a legal privilege, the licensee fails to testify after proper notice.</text>
+        <text>Except in the exercise of a recognized legal privilege, the licensee fails to testify after proper notice.</text>
       </para>
     </para>
     <para>
@@ -465,7 +465,18 @@
         <text>Not unanimous, a de novo hearing on the matter shall be conducted by a quorum of the Commission.</text>
       </para>
     </para>
-    <annotations/>
+    <para>
+      <num>H.</num>
+      <text>There shall be no discovery in adjudicatory hearings. This includes, but is not limited to, depositions, interrogatories, and requests for production of documents.</text>
+    </para>
+    <para>
+      <num>I.</num>
+      <text>There shall be no dispositive motions in adjudicatory hearings. This includes, but is not limited to, motions to dismiss and motions for summary judgement.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-159-F" target-path="09|10|04|.06" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-163-F" target-path="09|10|04|.06" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -473,13 +484,20 @@
     <heading>Reciprocity.</heading>
     <para>
       <num>A.</num>
-      <text>An individual whose license is suspended or revoked in another state or country is suspended or revoked in this State.</text>
+      <text>The license of a person who is licensed in another jurisdiction and whose foreign license is revoked or suspended by that jurisdiction shall be revoked or suspended for an equivalent period.</text>
     </para>
     <para>
       <num>B.</num>
-      <text>Denial of a license by the racing commission of another state may be considered as grounds for the denial of a license by the Commission.</text>
+      <text>An individual who is suspended, revoked, or not in good standing with either the Horseracing Integrity and Safety Authority, Horseracing Integrity Welfare Unit, or the United States Trotting Association shall not be eligible for license in this State.</text>
     </para>
-    <annotations/>
+    <para>
+      <num>C.</num>
+      <text>If a person’s application for a license in another jurisdiction has been denied, the Commission shall not issue a license to or renew the license of that person without express written approval of the Executive Director.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-159-F" target-path="09|10|04|.07" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-163-F" target-path="09|10|04|.07" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="09|10|04|.08">
     <prefix>Regulation</prefix>
@@ -2251,6 +2269,9 @@
     <annotation managed="false" type="Authority" dest="container">Business Regulation Article, §§<cite doc="Md. Code" path="gbr|11-207">11-207</cite>, <cite doc="Md. Code" path="gbr|11-210">11-210</cite>, <cite doc="Md. Code" path="gbr|11-303">11-303</cite>, <cite doc="Md. Code" path="gbr|11-305">11-305</cite>, <cite doc="Md. Code" path="gbr|11-308">11-308</cite>, <cite doc="Md. Code" path="gbr|11-310">11-310</cite>, <cite doc="Md. Code" path="gbr|11-316">11-316</cite>—<cite doc="Md. Code" path="gbr|11-319">11-319</cite>, <cite doc="Md. Code" path="gbr|11-508">11-508</cite>, <cite doc="Md. Code" path="gbr|11-518">11-518</cite>, <cite doc="Md. Code" path="gbr|11-519">11-519</cite>, <cite doc="Md. Code" path="gbr|11-608">11-608</cite>, <cite doc="Md. Code" path="gbr|11-626">11-626</cite>, <cite doc="Md. Code" path="gbr|11-804">11-804</cite>,<br/>11-804.1, 11-811, 11-825, and 11-827; <cite doc="Md. Code" path="gsg|9-1">State Government Article, §9-1</cite>A-29; Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1995-04-10">Effective date: April 10, 1995 (22:7 Md. R. 535)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1999-03-22"><cite path="|09|10|04|.03">Regulation .03</cite> amended effective March 22, 1999 (26:6 Md. R. 484)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|09|10|04|.06|A.">Regulation .06A</cite>, D—F amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|09|10|04|.06|H.">Regulation .06H</cite>, I adopted effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|09|10|04|.07">Regulation .07</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2002-09-30"><cite path="|09|10|04|.08">Regulation .08</cite> amended effective March 22, 1999 (26:6 Md. R. 484); May 29, 2000 (27:10 Md. R. 965); September 30, 2002 (29:19 Md. R. 1523)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-07-29"><cite path="|09|10|04|.08|A.">Regulation .08A</cite> amended effective July 29, 2019 (46:15 Md. R. 654)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2017-04-24"><cite path="|09|10|04|.08|E.">Regulation .08E</cite> amended effective April 24, 2017 (44:8 Md. R. 401)</annotation>

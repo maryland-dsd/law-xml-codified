@@ -299,11 +299,19 @@
           <text>Meet one of the following qualifications:</text>
           <para>
             <num>(i)</num>
-            <text>Passing score as established by the State Superintendent of Schools on a nationally recognized, portfolio-based performance assessment approved by the State Board of Education; or</text>
+            <text>Passing score as established by the State Superintendent of Schools on a nationally recognized, portfolio-based performance assessment approved by the State Board of Education;</text>
           </para>
           <para>
             <num>(ii)</num>
-            <text>Completion of a comprehensive local school system teacher induction program that meets the requirements listed under <cite path="13A|12|02|.03|B.|(2)">§B(2) of this regulation</cite>.</text>
+            <text>A portfolio-based assessment of a teacher preparation program that has national accreditation or has been approved by the Department;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Completion of a comprehensive local school system teacher induction program that meets the requirements listed under <cite path="13A|12|02|.03|B.|(2)">§B(2) of this regulation</cite>; or</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>Completion of the MSDE-Sponsored Registered Teacher Apprenticeship Program.</text>
           </para>
         </para>
       </para>
@@ -435,14 +443,18 @@
           </para>
           <para>
             <num>(ii)</num>
-            <text>An effective, or comparable, rating on a year-end evaluation if the individual is employed by a Maryland local school system, State-operated school, or approved nonpublic school approved under COMAR 13A.09.10;</text>
+            <text>Two years of effective, or comparable, teacher evaluations from a school or school system;</text>
           </para>
           <para>
             <num>(iii)</num>
-            <text>Complete a comprehensive induction program under <cite path="13A|12|02|.03|B.|(2)">§B(2) of this regulation</cite> if the individual is employed by a Maryland local school system; or</text>
+            <text>An effective, or comparable, rating on a year-end evaluation if the individual is employed by a Maryland local school system, State-operated school, or approved nonpublic school approved under COMAR 13A.09.10;</text>
           </para>
           <para>
             <num>(iv)</num>
+            <text>Complete a comprehensive induction program under <cite path="13A|12|02|.03|B.|(2)">§B(2) of this regulation</cite> if the individual is employed by a Maryland local school system; or</text>
+          </para>
+          <para>
+            <num>(v)</num>
             <text>Hold a National Board Certificate from the National Board for Professional Teaching Standards; and</text>
           </para>
         </para>
@@ -471,14 +483,18 @@
           </para>
           <para>
             <num>(ii)</num>
-            <text>An effective, or comparable, rating on a year-end evaluation if the individual is employed by a Maryland local school system, State-operated school, or approved nonpublic school approved under COMAR 13A.09.10;</text>
+            <text>Two years of effective, or comparable, evaluations from a school or school system;</text>
           </para>
           <para>
             <num>(iii)</num>
-            <text>Complete a comprehensive induction program under <cite path="13A|12|02|.03|B.|(2)">§B(2) of this regulation</cite> if the individual is employed by a Maryland local school system; or</text>
+            <text>An effective, or comparable, rating on a year-end evaluation if the individual is employed by a Maryland local school system, State-operated school, or approved nonpublic school approved under COMAR 13A.09.10;</text>
           </para>
           <para>
             <num>(iv)</num>
+            <text>Complete a comprehensive induction program under <cite path="13A|12|02|.03|B.|(2)">§B(2) of this regulation</cite> if the individual is employed by a Maryland local school system; or</text>
+          </para>
+          <para>
+            <num>(v)</num>
             <text>Hold a National Board Certificate from the National Board for Professional Teaching Standards; and</text>
           </para>
         </para>
@@ -674,6 +690,7 @@
     </para>
     <annotations>
       <annotation app="2026-03-02" doc="Maryland Register, Volume 53, Issue 4" eff="2026-03-02" path="regulations|final|25-254-F" target-path="13A|12|02|.03" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-151-F" target-path="13A|12|02|.03" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -1399,7 +1416,7 @@
     <annotations/>
   </section>
   <annotations>
-    <annotation managed="false" type="Authority" dest="container">Education Article, §§<cite doc="Md. Code" path="ged|2-205">2-205</cite>, <cite doc="Md. Code" path="ged|2-303">2-303</cite>(g), <cite doc="Md. Code" path="ged|6-701">6-701</cite>—<cite doc="Md. Code" path="ged|6-708">6-708</cite>, <cite doc="Md. Code" path="ged|8-3">8-3</cite>A-<cite doc="Md. Code" path="ged|03">03</cite> and <cite doc="Md. Code" path="ged|8-701">8-701</cite>—<cite doc="Md. Code" path="ged|8-708">8-708</cite>, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="Authority" dest="container">Education Article, §§<cite doc="Md. Code" path="ged|2-205">2-205</cite>, <cite doc="Md. Code" path="ged|2-303">2-303</cite>(g), <cite doc="Md. Code" path="ged|6-126">6-126</cite>, <cite doc="Md. Code" path="ged|6-701">6-701</cite>—<cite doc="Md. Code" path="ged|6-708">6-708</cite>, <cite doc="Md. Code" path="ged|8-3">8-3</cite>A-<cite doc="Md. Code" path="ged|03">03</cite> and <cite doc="Md. Code" path="ged|8-701">8-701</cite>—<cite doc="Md. Code" path="ged|8-708">8-708</cite>, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1989-01-01">For a history of certification requirements before January 1, 1989, see the Administrative History for COMAR 13A.07.01.</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1989-01-01">Regulations <cite path="|13A|12|02|.01">.01</cite>—<cite path="|13A|12|02|.06">.06</cite>, .08—.13, and .15—.48 adopted effective January 1, 1989 (15:26 Md. R. 2986)</annotation>
@@ -1476,7 +1493,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-05-28"><cite path="|13A|12|02|.28">Regulation .28</cite> adopted effective May 28, 2012 (39:10 Md. R. 661)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2014-07-07"><cite path="|13A|12|02|.29">Regulation .29</cite> adopted effective July 7, 2014 (41:13 Md. R. 753)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2024-04-01" discontinuity="true">Regulations <cite path="|13A|12|02|.01">.01</cite>—<cite path="|13A|12|02|.29">.29</cite> repealed under Subtitle 12 Certification Chapter 02 Teachers and new Regulations <cite path="|13A|12|02|.01">.01</cite>—<cite path="|13A|12|02|.08">.08</cite> adopted under Subtitle 12 Educator Licensure Chapter 02 Teachers effective April 1, 2024 (51:5 Md R. 231)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-03-02"><cite path="|13A|12|02|.03">Regulation .03</cite> amended effective March 3, 2025 (52:4 Md. R. 220); March 2, 2026 (53:4 Md. R. 186)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|13A|12|02|.03">Regulation .03</cite> amended effective March 3, 2025 (52:4 Md. R. 220); March 2, 2026 (53:4 Md. R. 186); January 7, 2027 (53:26 Md. R. 1422)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|12|02|.06|C.">Regulation .06C</cite> amended effective March 3, 2025 (52:4 Md. R. 220)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|12|02|.07|A.">Regulation .07A</cite> amended effective March 3, 2025 (52:4 Md. R. 220)</annotation>
     <annotation app="2026-03-02" doc="Maryland Register, Volume 53, Issue 4" eff="2026-03-02" path="regulations|final|25-254-F" target-path="13A|12|02|annos" type="History" display="false"/>

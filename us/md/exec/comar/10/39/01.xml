@@ -62,7 +62,7 @@
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.01" type="History" display="false"/>
     </annotations>
   </section>
-  <section>
+  <section emergency="true">
     <prefix>Regulation</prefix>
     <num>.02</num>
     <heading>Definitions.</heading>
@@ -163,7 +163,7 @@
       </para>
       <para>
         <num>(10)</num>
-        <text>“Good standing” means without an encumbrance that limits or restricts practice, such as revocation, suspension, or probation.</text>
+        <text>“Good standing” means active and without an encumbrance that limits or restricts practice, such as revocation, suspension, or probation.</text>
       </para>
       <para>
         <num>(11)</num>
@@ -214,6 +214,7 @@
       <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|01" type="History"/>
       <annotation app="2026-08-25" doc="Maryland Register, Volume 53, Issue 19" eff="2026-09-28" path="regulations|emergency|26-127-E" target-path="10|39|01|.02" type="History" display="false" exp="2027-02-21"/>
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.02" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-191-F" target-path="10|39|01|.02" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -324,7 +325,7 @@
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.04" type="History" display="false"/>
     </annotations>
   </section>
-  <section cache:ref-path="10|39|01|.05">
+  <section emergency="true" cache:ref-path="10|39|01|.05">
     <prefix>Regulation</prefix>
     <num>.05</num>
     <heading>Qualifications for Certification.</heading>
@@ -368,12 +369,16 @@
         </para>
         <para>
           <num>(b)</num>
-          <text>Is in good standing; and</text>
+          <text>Is in good standing;</text>
         </para>
       </para>
       <para>
         <num>(2)</num>
-        <text>Have successfully completed a nursing assistant training program that meets the standards for an approved nursing assistant training program set by the Board.</text>
+        <text>Have successfully completed a nursing assistant training program that meets the standards for an approved nursing assistant training program set by the Board; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Have practiced as a nursing assistant for at least 16 hours within the 2 years preceding the time of application.</text>
       </para>
     </para>
     <para>
@@ -460,9 +465,10 @@
       <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|01" type="History"/>
       <annotation app="2026-08-25" doc="Maryland Register, Volume 53, Issue 19" eff="2026-09-28" path="regulations|emergency|26-127-E" target-path="10|39|01|.05" type="History" display="false" exp="2027-02-21"/>
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.05" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-191-F" target-path="10|39|01|.05" type="History" display="false"/>
     </annotations>
   </section>
-  <section cache:ref-path="10|39|01|.06">
+  <section emergency="true" cache:ref-path="10|39|01|.06">
     <prefix>Regulation</prefix>
     <num>.06</num>
     <heading>Application for Certification.</heading>
@@ -514,12 +520,12 @@
         </para>
         <para>
           <num>(b)</num>
-          <text>Shall submit written verification, as required by the Board, of program completion to the Board after 5 business days of the applicant’s program completion.</text>
+          <text>Shall submit written verification, as required by the Board, of program completion to the Board no later than 5 business days after the applicant’s program completion.</text>
         </para>
       </para>
       <para>
         <num>(4)</num>
-        <text>An applicant shall submit an application for initial certification after 24 months of the date of completion of an approved nursing assistant training program, an approved acute care nursing assistant training program, or portion of an approved nursing education program.</text>
+        <text>An applicant shall submit an application for initial certification no later than 24 months after the date of completion of an approved nursing assistant training program, an approved acute nursing assistant training program, or portion of an approved nursing education program.</text>
       </para>
       <para>
         <num>(5)</num>
@@ -610,9 +616,10 @@
       <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|01" type="History"/>
       <annotation app="2026-08-25" doc="Maryland Register, Volume 53, Issue 19" eff="2026-09-28" path="regulations|emergency|26-127-E" target-path="10|39|01|.06" type="History" display="false" exp="2027-02-21"/>
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.06" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-191-F" target-path="10|39|01|.06" type="History" display="false"/>
     </annotations>
   </section>
-  <section>
+  <section emergency="true">
     <prefix>Regulation</prefix>
     <num>.07</num>
     <heading>Nursing Assistant Competency Evaluation.</heading>
@@ -630,11 +637,11 @@
     </para>
     <para>
       <num>B.</num>
-      <text>Except for service members, an individual shall sit for a nursing assistant competency evaluation after 24 months of meeting the educational requirements set forth in <cite path="|10|39|01|.05|A.|(1)">Regulation .05A(1) of this chapter</cite>.</text>
+      <text>Except or service members, an individual shall sit for a nursing assistant competency evaluation no later than 24 months after meeting the educational requirements set forth in <cite path="|10|39|01|.05|A.|(1)">Regulation .05A(1) of this chapter</cite>.</text>
     </para>
     <para>
       <num>C.</num>
-      <text>An individual who fails to sit for a nursing assistant competency evaluation after 24 months of meeting the educational qualifications must re-take an approved nursing assistant training program or approved acute care nursing assistant training program in order to be eligible to sit for a nursing assistant competency evaluation.</text>
+      <text>An individual who fails to take and pass a nursing assistant competency evaluation within 24 months of meeting the educational qualifications must re-take an approved nursing assistant training program or approved acute care nursing assistant training program in order to be eligible to sit for a nursing assistant competency evaluation.</text>
     </para>
     <para>
       <num>D.</num>
@@ -656,6 +663,7 @@
       <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|01" type="History"/>
       <annotation app="2026-08-25" doc="Maryland Register, Volume 53, Issue 19" eff="2026-09-28" path="regulations|emergency|26-127-E" target-path="10|39|01|.07" type="History" display="false" exp="2027-02-21"/>
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.07" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-191-F" target-path="10|39|01|.07" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -718,7 +726,7 @@
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.09" type="History" display="false"/>
     </annotations>
   </section>
-  <section cache:ref-path="10|39|01|.10">
+  <section emergency="true" cache:ref-path="10|39|01|.10">
     <prefix>Regulation</prefix>
     <num>.10</num>
     <heading>Expiration and Renewal.</heading>
@@ -838,7 +846,7 @@
         </para>
         <para>
           <num>(b)</num>
-          <text>If a CNA-II, complete a nursing assistant training program..</text>
+          <text>If a CNA-II, complete a CNA-I nursing assistant training program..</text>
         </para>
       </para>
     </para>
@@ -902,6 +910,7 @@
       <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|01" type="History"/>
       <annotation app="2026-08-25" doc="Maryland Register, Volume 53, Issue 19" eff="2026-09-28" path="regulations|emergency|26-127-E" target-path="10|39|01|.10" type="History" display="false" exp="2027-02-21"/>
       <annotation app="2026-11-09" doc="Maryland Register, Volume 53, Issue 22" eff="2026-11-09" path="regulations|final|26-127-F" target-path="10|39|01|.10" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-191-F" target-path="10|39|01|.10" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -953,6 +962,11 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-03-30"><cite path="|10|39|01|.09|A.">Regulation .09A</cite> amended as an emergency provision effective September 22, 2022 (49:22 Md. R. 975); emergency status expired effective March 30, 2023</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-06-08" discontinuity="true">Chapter revised as an emergency provision effective April 3, 2026 (53:9 Md. R. 411); amended permanently effective June 8, 2026 (53:11 Md. R. 484)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-09"><cite path="|10|39|01|.04|A.">Regulation .04A</cite> amended as an emergency provision effective August 25, 2026 (53:19 Md. R. 943); amended permanently effective November 9, 2026 (53:22 Md. R 1109)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|39|01|.02|B.">Regulation .02B</cite> amended effective January 7, 2027 (53:26 Md. R, 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|39|01|.05|C.">Regulation .05C</cite> amended effective January 7, 2027 (53:26 Md. R, 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|39|01|.06|A.">Regulation .06A</cite> amended effective January 7, 2027 (53:26 Md. R, 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|39|01|.07|B.">Regulation .07B</cite>, C amended effective January 7, 2027 (53:26 Md. R, 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|39|01|.10|C.">Regulation .10C</cite> amended effective January 7, 2027 (53:26 Md. R, 1421)</annotation>
   </annotations>
   <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|01" type="History"/>
 </container>

@@ -356,7 +356,7 @@
   </section>
   <section cache:ref-path="36|07|06|.08">
     <prefix>Regulation</prefix>
-    <num>.08</num>
+    <num emergency="true">.08</num>
     <heading>Instant Bingo Machine Additional Requirements</heading>
     <para>
       <num>A.</num>
@@ -575,8 +575,10 @@
       </para>
     </para>
     <annotations>
+      <annotation managed="false" type="Emergency Action">53:26 26-174-E (Regulation .08) EMERGENCY ACTION IN EFFECT 11/27/2026 — 5/26/2027</annotation>
       <annotation app="2026-05-25" doc="Maryland Register, Volume 53, Issue 10" eff="2026-05-25" path="regulations|final|25-289-F" target-path="36|07|06|.08" type="History" display="false"/>
       <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-174-F" target-path="36|07|06|.08" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|emergency|26-174-E" target-path="36|07|06|.08" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -784,8 +786,8 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-12-12">Regulations <cite path="|36|07|06|.01">.01</cite>—<cite path="|36|07|06|.10">.10</cite> adopted as an emergency provision effective August 26, 2013 (40:20 Md. R. 1650); adopted permanently effective December 12, 2013 (40:24 Md. R. 2019)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-05-25"><cite path="|36|07|06|.08|A.">Regulation .08A</cite> amended effective May 25, 2026 (53:10 Md. R. 459)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|06|.08|D.">Regulation .08D</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|06|.08|F.">Regulation .08F</cite> adopted effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-27"><cite path="|36|07|06|.08|D.">Regulation .08D</cite> amended as an emergency provision effective November 27, 2026 (53:26 Md. R. 1419)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-27"><cite path="|36|07|06|.08|F.">Regulation .08F</cite> adopted as an emergency provision effective November 27, 2026 (53:26 Md. R. 1419)</annotation>
     <annotation app="2026-05-25" doc="Maryland Register, Volume 53, Issue 10" eff="2026-05-25" path="regulations|final|25-289-F" target-path="36|07|06|annos" type="History" display="false"/>
   </annotations>
 </container>

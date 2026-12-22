@@ -207,7 +207,7 @@
     </para>
     <annotations/>
   </section>
-  <section>
+  <section cache:ref-path="07|03|25|.04">
     <prefix>Regulation</prefix>
     <num>.04</num>
     <heading>Application Process.</heading>
@@ -217,24 +217,24 @@
     </para>
     <para>
       <num>B.</num>
-      <text>A complete CMN Program application shall include:</text>
+      <text>A navigator shall submit a complete CMN Program application that includes:</text>
       <para>
         <num>(1)</num>
         <text>A completed application form provided by the Office that is signed and dated by a navigator or the applicant;</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>A completed certification of serious illness or need for life support equipment form that shall include, at a minimum, the following:</text>
+        <text>A completed certification of serious illness or need for life support equipment form that includes, at a minimum, the following:</text>
         <para>
           <num>(a)</num>
           <text>A certification of a serious illness or the need for life-support equipment made by:</text>
           <para>
             <num>(i)</num>
-            <text>A licensed physician; or</text>
+            <text>A medical professional to include a licensed physician, physician assistant, or certified nurse practitioner; or</text>
           </para>
           <para>
             <num>(ii)</num>
-            <text>A certified nurse practitioner;</text>
+            <text>The applicant attesting that they or their minor child have a serious illness or need for life support equipment;</text>
           </para>
         </para>
         <para>
@@ -247,7 +247,7 @@
         </para>
         <para>
           <num>(d)</num>
-          <text>The name, address, telephone number, physician or certified nurse practitioner license number, and signature of the certifying physician or certified nurse practitioner; and</text>
+          <text>If a medical professional is providing the certification described under <cite path="07|03|25|.04|B.|(2)|(a)|(i)">§B(2)(a)(i) of this regulation</cite>, the name, address, telephone number, license number, and signature of the certifying medical professional; and</text>
         </para>
         <para>
           <num>(e)</num>
@@ -263,7 +263,9 @@
         <text>A termination notice issued by a fuel vendor or utility vendor.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-125-F" target-path="07|03|25|.04" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="07|03|25|.05">
     <prefix>Regulation</prefix>
@@ -651,5 +653,6 @@
   <annotations>
     <annotation managed="false" type="Authority" dest="container">Human Services Article, §§<cite doc="Md. Code" path="ghu|5-5">5-5</cite>A-<cite doc="Md. Code" path="ghu|07">07</cite>, <cite doc="Md. Code" path="ghu|5-5">5-5</cite>A-<cite doc="Md. Code" path="ghu|08">08</cite>, and <cite doc="Md. Code" path="ghu|5-608">5-608</cite>, Annotated Code of Maryland<br/>(Agency Note: Federal Regulatory Reference — 45 CFR 96, Subpart H)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-07-16">Effective date: July 16, 2020 (47:14 Md. R. 674)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|07|03|25|.04|B.">Regulation .04B</cite> amended effective January 7, 2027 (53:26 Md. R. 1420)</annotation>
   </annotations>
 </container>

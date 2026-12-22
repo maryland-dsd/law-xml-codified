@@ -31,7 +31,7 @@
       </para>
       <para>
         <num>(3)</num>
-        <text>“Carrier” means an insurer or nonprofit health service plan.</text>
+        <text>“Carrier” means an insurer, nonprofit health service plan, or dental plan organization.</text>
       </para>
       <para>
         <num>(4)</num>
@@ -39,42 +39,48 @@
       </para>
       <para>
         <num>(5)</num>
-        <text>“Explanation of benefits” means the document that is provided by a carrier to an insured that explains the claims paid, reduced, or denied by the carrier.</text>
+        <text>“Dental plan organization” has the meaning stated in <cite doc="Md. Code" path="gin|14-401">Insurance Article, §14-401(c), Annotated Code of Maryland</cite>.</text>
       </para>
       <para>
         <num>(6)</num>
-        <text>“Hospital-based physician” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite> and does not include an on-call physician.</text>
+        <text>“Explanation of benefits” means the document that is provided by a carrier to an insured that explains the claims paid, reduced, or denied by the carrier.</text>
       </para>
       <para>
         <num>(7)</num>
-        <text>“Insured” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
+        <text>“Hospital-based physician” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite> and does not include an on-call physician.</text>
       </para>
       <para>
         <num>(8)</num>
-        <text>“Insurer” has the meaning stated in <cite doc="Md. Code" path="gin|1-101">Insurance Article, §1-101, Annotated Code of Maryland</cite>.</text>
+        <text>“Insured” means a person covered for benefits under a preferred provider insurance policy offered or administered by an insurer, nonprofit health service plan, or dental plan organization.</text>
       </para>
       <para>
         <num>(9)</num>
-        <text>“Nonpreferred provider” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
+        <text>“Insurer” has the meaning stated in <cite doc="Md. Code" path="gin|1-101">Insurance Article, §1-101, Annotated Code of Maryland</cite>.</text>
       </para>
       <para>
         <num>(10)</num>
-        <text>“Nonprofit health service plan” means a person who has a certificate of authority to operate as a nonprofit health service plan in Maryland.</text>
+        <text>“Nonpreferred provider” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
       </para>
       <para>
         <num>(11)</num>
-        <text>“On-call physician” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
+        <text>“Nonprofit health service plan” means a person who has a certificate of authority to operate as a nonprofit health service plan in Maryland.</text>
       </para>
       <para>
         <num>(12)</num>
-        <text>“Preferential basis” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
+        <text>“On-call physician” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
       </para>
       <para>
         <num>(13)</num>
+        <text>“Preferential basis” has the meaning stated in <cite doc="Md. Code" path="gin|14-201">Insurance Article, §14-201, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(14)</num>
         <text>“Preferred provider insurance policy” means a policy or insurance contract issued or delivered in the State by a carrier under which health care services furnished by a preferred provider are paid on a preferential basis.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-177-F" target-path="31|10|41|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -146,7 +152,7 @@
     <heading>Assignment of Benefits — Nonpreferred Providers.</heading>
     <para>
       <num>A.</num>
-      <text>This regulation applies to carriers who receive claims for services provided by physicians who are nonpreferred providers but are not on-call physicians or hospital-based physicians.</text>
+      <text>This regulation applies to carriers who receive claims for services provided by physicians or dentists who are nonpreferred providers but are not on-call physicians or hospital-based physicians.</text>
     </para>
     <para>
       <num>B.</num>
@@ -154,7 +160,7 @@
     </para>
     <para>
       <num>C.</num>
-      <text>Except as provided in <cite doc="Md. Code" path="gin|14-205">Insurance Article, §14-205</cite>.3(g), Annotated Code of Maryland, a carrier that receives a claim for services provided by a nonpreferred provider described in <cite path="31|10|41|.05|A.">§A of this regulation</cite> who accepts an assignment of benefits under a preferred provider insurance policy shall pay the nonpreferred provider directly if the nonpreferred provider:</text>
+      <text>Except as provided in Insurance Article, §§<cite doc="Md. Code" path="gin|14-205">14-205</cite>.<cite doc="Md. Code" path="gin|3">3</cite>(g) and <cite doc="Md. Code" path="gin|14-410">14-410</cite>.1(g), Annotated Code of Maryland, a carrier that receives a claim for services provided by a nonpreferred provider described in <cite path="31|10|41|.05|A.">§A of this regulation</cite> who accepts an assignment of benefits under a preferred provider insurance policy shall pay the nonpreferred provider directly if the nonpreferred provider:</text>
       <para>
         <num>(1)</num>
         <text>Provides a copy of the disclosure set forth in <cite path="|31|10|41|.06">Regulation .06 of this chapter</cite> to an insured before performing a health care service for the insured; and</text>
@@ -164,7 +170,9 @@
         <text>Submits a copy of the signed disclosure set forth in <cite path="|31|10|41|.06">Regulation .06 of this chapter</cite> to the carrier.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-177-F" target-path="31|10|41|.05" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="31|10|41|.06">
     <prefix>Regulation</prefix>
@@ -172,23 +180,25 @@
     <heading>Required Disclosure for Nonpreferred Providers Seeking Assignment of Benefits.</heading>
     <para>
       <num>A.</num>
-      <text>Except for a nonpreferred provider who is an on-call physician or a hospital-based physician, a nonpreferred provider who is a physician shall provide a copy of the disclosure set forth in <cite path="31|10|41|.06|B.">§B of this regulation</cite> to each insured before performing a health care service for the insured in order to qualify for an assignment of benefits under a preferred provider insurance policy.</text>
+      <text>Except for a nonpreferred provider who is an on-call physician or a hospital-based physician, a nonpreferred provider who is a physician or a dentist shall provide a copy of the disclosure set forth in <cite path="31|10|41|.06|B.">§B of this regulation</cite> to each insured before performing a health care service for the insured in order to qualify for an assignment of benefits under a preferred provider insurance policy.</text>
     </para>
     <para>
       <num>B.</num>
       <text>The disclosure text required by <cite path="31|10|41|.06|A.">§A of this regulation</cite> shall be printed in at least 12 point type and shall read as follows:</text>
       <text class="center">“IMPORTANT NOTICE REGARDING YOUR HEALTH INSURANCE</text>
-      <text>Your doctor is not a part of your health insurer’s network. You may pay more for the services provided by your doctor because:</text>
-      <text>• Your doctor’s charge may be higher than the amount your health insurer will pay and, if so, you may be required to pay the difference; and</text>
-      <text>• Your coinsurance, deductible and out-of-pocket maximum may be higher because your doctor is not in your health insurer’s network.</text>
-      <text>Your doctor may charge you for services not covered under your health insurance contract.</text>
-      <text>Your doctor will provide you with the following information before performing the services for you:</text>
+      <text>Your provider is not a part of your health insurer’s network. You may pay more for the services provided by your provider because:</text>
+      <text>• Your provider’s charge may be higher than the amount your health insurer will pay and, if so, you may be required to pay the difference; and</text>
+      <text>• Your coinsurance, deductible and out-of-pocket maximum may be higher because your provider is not in your health insurer’s network.</text>
+      <text>Your provider may charge you for services not covered under your health insurance contract.</text>
+      <text>Your provider will give you the following information before performing the services for you:</text>
       <text>• An estimate of the cost of the services;</text>
       <text>• Any payment terms that apply; and</text>
-      <text>• Whether your doctor will charge you interest on any unpaid balance, and the amount of the interest, if any.</text>
-      <text>I, [patient’s name] __________________________ received the information above and authorize my health insurer to reimburse my doctor directly for the services provided [today’s date]_______________.”</text>
+      <text>• Whether your provider will charge you interest on any unpaid balance, and the amount of the interest, if any.</text>
+      <text>I, [patient’s name] __________________________ received the information above and authorize my health insurer to reimburse my provider directly for the services rendered [today’s date]_______________.”</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-177-F" target-path="31|10|41|.06" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="31|10|41|.07">
     <prefix>Regulation</prefix>
@@ -199,11 +209,11 @@
       <text>A carrier shall provide the information listed in <cite path="31|10|41|.07|B.">§B of this regulation</cite> with the payment to the insured for health care services if:</text>
       <para>
         <num>(1)</num>
-        <text>The carrier receives a claim for health care services provided by a physician who is a nonpreferred provider and who is not an on-call physician or a hospital-based physician; and</text>
+        <text>The carrier receives a claim for health care services provided by a physician or a dentist who is a nonpreferred provider and who is not an on-call physician or a hospital-based physician; and</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>The insured did not provide an assignment of benefits to the physician who provided the health care services.</text>
+        <text>The insured did not provide an assignment of benefits to the physician or dentist who provided the health care services.</text>
       </para>
     </para>
     <para>
@@ -234,10 +244,16 @@
       <num>D.</num>
       <text>If the payment for a claim is sent to the insured by the carrier separately from the explanation of benefits, the carrier shall include the information required under §§A and B of this regulation with the payment of claim.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-177-F" target-path="31|10|41|.07" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
-    <annotation managed="false" type="Authority" dest="container">Insurance Article, §§<cite doc="Md. Code" path="gin|2-109">2-109</cite>(a)(<cite doc="Md. Code" path="gin|1">1</cite>), <cite doc="Md. Code" path="gin|14-205">14-205</cite>.2, and 14-205.3, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="Authority" dest="container">Insurance Article, §§<cite doc="Md. Code" path="gin|2-109">2-109</cite>(a)(<cite doc="Md. Code" path="gin|1">1</cite>), <cite doc="Md. Code" path="gin|14-205">14-205</cite>.<cite doc="Md. Code" path="gin|2">2</cite>, <cite doc="Md. Code" path="gin|14-205">14-205</cite>.<cite doc="Md. Code" path="gin|3">3</cite>, and <cite doc="Md. Code" path="gin|14-410">14-410</cite>.0, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-09-19">Effective date: September 19, 2011 (38:19 Md. R. 1148)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-07"><cite path="|31|10|41|.02|B.">Regulation .02B</cite> amended effective January 7, 2026 (53:26 Md. R. 1423)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-07"><cite path="|31|10|41|.05|A.">Regulation .05A</cite>, C amended effective January 7, 2026 (53:26 Md. R. 1423)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-07"><cite path="|31|10|41|.06">Regulation .06</cite> amended effective January 7, 2026 (53:26 Md. R. 1423)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-07"><cite path="|31|10|41|.07|A.">Regulation .07A</cite> amended effective January 7, 2026 (53:26 Md. R. 1423)</annotation>
   </annotations>
 </container>

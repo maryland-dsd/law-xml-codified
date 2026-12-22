@@ -104,14 +104,16 @@
       </para>
       <para>
         <num>(2)</num>
-        <text>Maintain an affiliation with at least one trauma Primary Adult Resource Center (PARC), level I, or level II licensed short-term general hospital or children’s hospital in Maryland through which the provider entity is authorized to provide community violence prevention services to beneficiaries in the hospital; and</text>
+        <text>Maintain an affiliation with at least one hospital in Maryland through which the provider entity is authorized to provide community violence prevention services to beneficiaries in the hospital; and</text>
       </para>
       <para>
         <num>(3)</num>
         <text>Ensure that the certified violence prevention professional is providing community violence prevention services in compliance with any applicable standard of care, rule, regulation, and State or federal law.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-119-F" target-path="10|09|63|.03" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="10|09|63|.04">
     <prefix>Regulation</prefix>
@@ -171,9 +173,11 @@
     </para>
     <para>
       <num>C.</num>
-      <text>The Program shall cover a maximum of 100 30-minute units of services in a rolling 12-month period.</text>
+      <text>The Program shall cover a maximum of 200 15-minute units of services in a rolling 12-month period.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-119-F" target-path="10|09|63|.04" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -186,13 +190,15 @@
     </para>
     <para>
       <num>B.</num>
-      <text>Delivered by a provider that is not affiliated with a trauma PARC, level I, or level II licensed short-term general hospital or children’s hospital in Maryland; and</text>
+      <text>Delivered by a provider that is not affiliated with a hospital in Maryland through which the provider entity is authorized to provide community violence prevention services to beneficiaries in the hospital; or</text>
     </para>
     <para>
       <num>C.</num>
-      <text>Provided in excess of 100 30-minute units of services in a rolling 12-month period.</text>
+      <text>Provided in excess of 200 15-minute units of services in a rolling 12-month period.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-119-F" target-path="10|09|63|.05" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="10|09|63|.06">
     <prefix>Regulation</prefix>
@@ -267,17 +273,23 @@
       <text>Reimbursement.</text>
       <para>
         <num>(1)</num>
-        <text>Payments shall be made in 30-minute units of service.</text>
+        <text>Payments shall be made in 15-minute units of service.</text>
       </para>
       <para>
         <num>(2)</num>
         <text>Effective July 1, 2023, rates for the services outlined in this chapter shall be reimbursed at $32.76 per unit.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-119-F" target-path="10|09|63|.06" type="History" display="false"/>
+    </annotations>
   </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container">Health-General Article, §§2-104(b), 15-103, and 15-105, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2023-11-13">Effective date: November 13, 2023 (50:22 Md. R. 974)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|09|63|.03|B.">Regulation .03B</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|09|63|.04|C.">Regulation .04C</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|09|63|.05|B.">Regulation .05B</cite>, C amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|09|63|.06|G.">Regulation .06G</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
   </annotations>
 </container>

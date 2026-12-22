@@ -402,7 +402,12 @@
             <td data-text-align="center" data-vertical-align="middle">27</td>
           </tr>
           <tr>
-            <td data-vertical-align="middle" class="text-indent-1">(4) Nonresident farm vehicle temporary registration plate:</td>
+            <td data-vertical-align="middle" class="text-indent-1">(4) Nonresident permit for vehicles not subject to registration when the nonresident is a member of the uniformed services and is serving on active duty in this State or an adjoining state, or the District of Columbia</td>
+            <td data-text-align="center" data-vertical-align="middle">13-402.1</td>
+            <td data-text-align="center" data-vertical-align="middle">0</td>
+          </tr>
+          <tr>
+            <td data-vertical-align="middle" class="text-indent-1">(5) Nonresident farm vehicle temporary registration plate:</td>
             <td data-text-align="center" data-vertical-align="middle">13-935</td>
             <td/>
           </tr>
@@ -481,6 +486,7 @@
     </text>
     <annotations>
       <annotation app="2025-09-01" doc="Maryland Register, Volume 52, Issue 17" eff="2025-09-01" path="regulations|final|25-087-F" target-path="11|11|05|.04" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-185-F" target-path="11|11|05|.04" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -816,7 +822,7 @@
     <annotations/>
   </section>
   <annotations>
-    <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="gtr|12-104">Transportation Article, §12-104(b), Annotated Code of Maryland</cite>, and as cited in Regulations <cite path="|11|11|05|.02">.02</cite>—<cite path="|11|11|05|.06">.06</cite> of this chapter</annotation>
+    <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="gtr|12-104">Transportation Article, §12-104(b), </cite>Annotated Code of Maryland, and as cited in Regulations <cite path="|11|11|05|.02">.02</cite>—<cite path="|11|11|05|.06">.06</cite> of this chapter</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1991-07-15">Regulations <cite path="|11|11|05|.01">.01</cite>—<cite path="|11|11|05|.08">.08</cite> adopted as an emergency provision effective July 15, 1991 (18:15 Md. R. 1721)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1992-01-01">Regulations <cite path="|11|11|05|.01">.01</cite>—<cite path="|11|11|05|.07">.07</cite> adopted permanently effective January 1, 1992 (18:25 Md. R. 2751)</annotation>
@@ -846,6 +852,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2000-10-02"><cite path="|11|11|05|.04|D.">Regulation .04D</cite> amended effective October 2, 2000 (27:19 Md. R. 1726)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2002-04-29"><cite path="|11|11|05|.04|H.">Regulation .04H</cite> amended effective October 18, 1999 (26:21 Md. R. 1630); April 29, 2002 (29:8 Md. R. 700)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2005-09-12"><cite path="|11|11|05|.04|I.">Regulation .04I</cite> amended as an emergency provision effective June 20, 2005 (32:14 Md. R. 1274); amended permanently effective September 12, 2005 (32:18 Md. R. 1520)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|11|11|05|.04|I.">Regulation .04I</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2004-11-22"><cite path="|11|11|05|.04|K.">Regulation .04K</cite> amended effective July 26, 1999 (26:15 Md. R. 1157); October 2, 2000 (27:19 Md. R. 1726); October 29, 2001 (28:21 Md. R. 1857): November 22, 2004 (31:23 Md. R. 1653)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2016-08-29"><cite path="|11|11|05|.04|K.">Regulation .04K</cite> repealed effective August 29, 2016 (43:17 Md. R. 955)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-07-01"><cite path="|11|11|05|.04|K.">Regulation .04K</cite> adopted effective July 1, 2020 (47:13 Md. R. 641)</annotation>

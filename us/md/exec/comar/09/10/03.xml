@@ -201,11 +201,11 @@
       <text>Stewards or judges to have violated a provision of this chapter may be subject to:</text>
       <para>
         <num>(1)</num>
-        <text>A fine of up to $2,500;</text>
+        <text>A fine of up to $10,000;</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>The suspension of any license issued by the Commission for a period of up to 360 days; and</text>
+        <text>The suspension of any license issued by the Commission for a period of up to 2 years; and</text>
       </para>
       <para>
         <num>(3)</num>
@@ -217,11 +217,11 @@
       <text>Commission to have violated a provision of this chapter may be subject to:</text>
       <para>
         <num>(1)</num>
-        <text>A fine of up to $5,000;</text>
+        <text>A fine of up to $25,000;</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>The suspension or revocation of any license issued by the Commission; and</text>
+        <text>The suspension or revocation of any license issued by the Commission, including lifetime revocation; and</text>
       </para>
       <para>
         <num>(3)</num>
@@ -306,7 +306,7 @@
               </tr>
               <tr>
                 <td>6—8.5</td>
-                <td>30 to 60</td>
+                <td>30 to 90</td>
               </tr>
               <tr>
                 <td>9—10.5</td>
@@ -314,7 +314,7 @@
               </tr>
               <tr>
                 <td>11 or more</td>
-                <td>180 to 360</td>
+                <td>180 to 730</td>
               </tr>
             </tbody>
           </table>
@@ -338,7 +338,7 @@
       </para>
       <para>
         <num>(10)</num>
-        <text>The stewards’ or judges’ ruling shall distinguish between the penalty for the underlying offense and any penalty based upon a steward’s or judge’s review of a the trainer’s cumulative points and regulatory record, which may be considered an aggravating factor in a case.</text>
+        <text>The stewards’ or judges’ ruling shall distinguish between the penalty for the underlying offense and any penalty based upon a steward’s or judge’s review of a trainer’s cumulative points and regulatory record, which may be considered an aggravating factor in a case.</text>
       </para>
       <para>
         <num>(11)</num>
@@ -371,6 +371,7 @@
     </para>
     <annotations>
       <annotation app="2026-05-25" doc="Maryland Register, Volume 53, Issue 10" eff="2026-05-25" path="regulations|final|25-308-F" target-path="09|10|03|.02" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-164-F" target-path="09|10|03|.02" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="09|10|03|.03">
@@ -1160,6 +1161,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2016-02-29"><cite path="|09|10|03|.01-1M">Regulation .01-1M</cite>-1 adopted effective February 29, 2016 (43:4 Md. R. 331)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-04-01"><cite path="|09|10|03|.01-2">Regulation .01-2</cite> adopted effective April 1, 2020 (47:6 Md. R. 341)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2015-02-16"><cite path="|09|10|03|.02">Regulation .02</cite> amended as an emergency provision effective January 1, 2015 (42:1 Md. R. 12); amended permanently effective February 16, 2015 (42:3 Md. R. 315)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|09|10|03|.02">Regulation .02</cite> amended effective January 7, 2027 (53:26 Md. R. 1420)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2017-04-24"><cite path="|09|10|03|.02|C.">Regulation .02C</cite> amended effective April 24, 2017 (44:8 Md. R. 401)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2003-04-28"><cite path="|09|10|03|.03|A.">Regulation .03A</cite> amended effective April 28, 2003 (30:8 Md. R. 539)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2003-04-28"><cite path="|09|10|03|.03|C.">Regulation .03C</cite> adopted as an emergency provision effective October 28, 2002 (29:23 Md. R. 1807); adopted permanently effective April 28, 2003 (30:8 Md. R. 539)</annotation>

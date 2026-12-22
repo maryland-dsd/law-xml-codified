@@ -171,7 +171,15 @@
     </para>
     <para>
       <num>B.</num>
-      <text>A facility with an approved capacity of more than 20 children shall have in attendance, in a ratio of at least one staff member for every 20 children present, staff members who are currently certified in approved first aid and CPR as specified in <cite path="13A|17|10|.02|A.">§A of this regulation</cite>.</text>
+      <text>A facility shall have in attendance at least one staff member who is currently certified in approved first aid and CPR as specified in <cite path="13A|17|10|.02|A.">§A of this regulation</cite>:</text>
+      <para>
+        <num>(1)</num>
+        <text>For every 20 children present in a group that includes preschoolers; or</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>For every 30 children present in a group of exclusively school age children..</text>
+      </para>
     </para>
     <para>
       <num>C.</num>
@@ -185,7 +193,9 @@
       <num>E.</num>
       <text>An operator shall maintain first aid supplies as required by the office, conveniently accessible for each group of children at the facility and at an off-site activity.</text>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-122-F" target-path="13A|17|10|.02" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -287,6 +297,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-03-21"><cite path="|13A|17|10|.01|A.">Regulation .01A</cite> amended effective March 21, 2011 (38:6 Md. R. 396)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-01-13"><cite path="|13A|17|10|.01|B.">Regulation .01B</cite> amended effective January 13, 2020 (47:1 Md. R. 16)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2010-04-19"><cite path="|13A|17|10|.02">Regulation .02</cite> amended effective April 19, 2010 (37:8 Md. R. 619)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|13A|17|10|.02|B.">Regulation .02B</cite> amended effective January 7, 2027 (53:26 Md. R. 1422)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2020-01-13"><cite path="|13A|17|10|.02|C.">Regulation .02C</cite> amended effective January 13, 2020 (47:1 Md. R. 16)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2024-02-05"><cite path="|13A|17|10|.04">Regulation .04</cite> amended as an emergency provision effective August 31, 2023 (50:20 Md. R. 885); amended permanently effective February 5, 2024 (51:2 Md. R. 76)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-03-21"><cite path="|13A|17|10|.04|I.">Regulation .04I</cite> adopted effective March 21, 2011 (38:6 Md. R. 396)</annotation>

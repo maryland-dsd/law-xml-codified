@@ -111,7 +111,7 @@
         <text>Fish species:</text>
         <para>
           <num>(a)</num>
-          <text>Alabama bass (Micropterus hensalli);</text>
+          <text>Alabama bass (Micropterus henshalli);</text>
         </para>
         <para>
           <num>(b)</num>
@@ -119,67 +119,67 @@
         </para>
         <para>
           <num>(c)</num>
-          <text>Asian swamp eel (Monoterus albus);</text>
-        </para>
-        <para>
-          <num>(d)</num>
           <text>Bighead carp (Hypophthalmichthys nobilis);</text>
         </para>
         <para>
-          <num>(e)</num>
+          <num>(d)</num>
           <text>Black carp (Mylopharynodon piceus);</text>
         </para>
         <para>
-          <num>(f)</num>
-          <text>Candiru (Vandellia cirrhosa);</text>
-        </para>
-        <para>
-          <num>(g)</num>
+          <num>(e)</num>
           <text>Chinese mitten crab (Eriocheir sinensis);</text>
         </para>
         <para>
-          <num>(h)</num>
+          <num>(f)</num>
+          <text>Chinese pond mussel (Sinanodonta woodiana);</text>
+        </para>
+        <para>
+          <num>(g)</num>
           <text>Eurasian river ruffe (Gymnocephalus cernuus);</text>
         </para>
         <para>
-          <num>(i)</num>
+          <num>(h)</num>
           <text>Grass carp (Ctenopharyngodon idella);</text>
         </para>
         <para>
-          <num>(j)</num>
+          <num>(i)</num>
           <text>Marbled crayfish (marmorkrebs) (Procambarus sp.);</text>
         </para>
         <para>
-          <num>(k)</num>
+          <num>(j)</num>
           <text>New Zealand Mudsnail (Potamopyrgus anitpodarum);</text>
         </para>
         <para>
-          <num>(l)</num>
+          <num>(k)</num>
           <text>Quagga mussel (Dreissena bugensis);</text>
         </para>
         <para>
-          <num>(m)</num>
-          <text>Red shiner (Notropis lutrensis, Cyprinella lutrensis);</text>
+          <num>(l)</num>
+          <text>Red shiner (Cyprinella lutrensis);</text>
         </para>
         <para>
-          <num>(n)</num>
+          <num>(m)</num>
           <text>Round goby (Neogobius melanostomus);</text>
         </para>
         <para>
-          <num>(o)</num>
+          <num>(n)</num>
           <text>Rudd (Scardinius erythrophthalmus);</text>
         </para>
         <para>
-          <num>(p)</num>
-          <text>Rusty crayfish (Orconectes rusticus);</text>
+          <num>(o)</num>
+          <text>Rusty crayfish (Faxonius rusticus);</text>
         </para>
         <para>
-          <num>(q)</num>
+          <num>(p)</num>
           <text>Silver carp (Hypophthalmichthys molitrix);</text>
         </para>
         <para>
-          <num>(r)</num>
+          <num>(q)</num>
           <text>Spotted bass (Micropterus punctulatus);</text>
+        </para>
+        <para>
+          <num>(r)</num>
+          <text>Swamp eel (Synbranchidae sp.);</text>
         </para>
         <para>
           <num>(s)</num>
@@ -199,11 +199,15 @@
         <text>Aquatic plant species:</text>
         <para>
           <num>(a)</num>
-          <text>Giant salvinia (Salvinia molesta); and</text>
+          <text>Giant salvinia (Salvinia molesta);</text>
         </para>
         <para>
           <num>(b)</num>
-          <text>Green Caulerpa seaweed (Caulerpa taxifolia).</text>
+          <text>Green Caulerpa seaweed (Caulerpa taxifolia); and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Waterwheel (Aldrovanda vesiculosa).</text>
         </para>
       </para>
     </para>
@@ -243,7 +247,7 @@
         </para>
         <para>
           <num>(h)</num>
-          <text>Virile crayfish (Orconectes virilis); and</text>
+          <text>Virile crayfish (Faxonius virilis); and</text>
         </para>
       </para>
       <para>
@@ -263,7 +267,7 @@
         </para>
         <para>
           <num>(d)</num>
-          <text>Water chestnut (Trapa natans).</text>
+          <text>Water chestnut (Trapa natans; Trapa bispinosa).</text>
         </para>
       </para>
     </para>
@@ -327,7 +331,10 @@
         </para>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-172-F" target-path="08|02|19|.04" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-144-F" target-path="08|02|19|.04" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -512,15 +519,68 @@
     <text>An individual may not use footgear with external felt soles in State waters or within five feet of State waters.</text>
     <annotations/>
   </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.08</num>
+    <heading>Pilot Program.</heading>
+    <para>
+      <num>A.</num>
+      <text>The Department may conduct pilot projects to demonstrate and evaluate new approaches for the management and control of nuisance organisms.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>The Department may select and designate certain persons to participate in a pilot project.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>An individual shall apply for a pilot program permit on a form provided by the Department.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>A participant shall:</text>
+      <para>
+        <num>(1)</num>
+        <text>Have a pilot program permit in order to participate in a pilot project;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Comply with any conditions of the permit; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Be eliminated from the pilot project at the discretion of the Department.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>The Department shall:</text>
+      <para>
+        <num>(1)</num>
+        <text>Develop pilot projects in cooperation with the appropriate advisory bodies created under <cite doc="Md. Code" path="gnr">Natural Resources Article, Title 4, Annotated Code of Maryland</cite>;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Prepare a written evaluation of the pilot project to be included in the annual Fisheries Management Plan report to the General Assembly; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Provide adequate notice of a pilot project through various media so that an interested individual has a reasonable opportunity to be informed.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-172-F" target-path="08|02|19|.08" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-144-F" target-path="08|02|19|.08" type="History" display="false"/>
+    </annotations>
+  </section>
   <annotations>
-    <annotation managed="false" type="Authority" dest="container">Natural Resources Article, §§<cite doc="Md. Code" path="gnr|4-205">4-205</cite>.1 and 4-816, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="Authority" dest="container">Natural Resources Article, §§<cite doc="Md. Code" path="gnr|4-205">4-205</cite>.<cite doc="Md. Code" path="gnr|1">1</cite> and <cite doc="Md. Code" path="gnr|4-816">4-816</cite>, Annotated Code of Maryland</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2005-01-06">Regulations .01, .02 adopted as an emergency provision effective November 23, 2004 (31:25 Md. R. 1788); adopted permanently effective January 6, 2005 (31:26 Md. R. 1861)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2006-11-06" discontinuity="true">Regulations .01 and .02 repealed and new Regulations <cite path="|08|02|19|.01">.01</cite>—<cite path="|08|02|19|.06">.06</cite> adopted effective November 6, 2006 (33:22 Md. R. 1731)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2012-02-06"><cite path="|08|02|19|.02|B.">Regulation .02B</cite> amended effective November 3, 2008 (35:22 Md. R. 1956); February 6, 2012 (39:2 Md. R. 140)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-03-21"><cite path="|08|02|19|.04">Regulation .04</cite> amended effective March 21, 2011 (38:6 Md. R. 394)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2021-03-22"><cite path="|08|02|19|.04|A.">Regulation .04A</cite> amended effective September 24, 2007 (34:19 Md. R. 1649); August 24, 2009 (36:17 Md. R. 1312); October 28, 2013 (40:21 Md. R. 1774); March 22, 2021 (48:6 Md. R. 237)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-10-17"><cite path="|08|02|19|.04|B.">Regulation .04B</cite> amended effective August 24, 2009 (36:17 Md. R. 1312); October 17, 2011 (38:21 Md. R. 1276)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|08|02|19|.04|A.">Regulation .04A</cite> amended effective September 24, 2007 (34:19 Md. R. 1649); August 24, 2009 (36:17 Md. R. 1312); October 28, 2013 (40:21 Md. R. 1774); March 22, 2021 (48:6 Md. R. 237); January 7, 2027 (53:26 Md. R. 1420)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|08|02|19|.04|B.">Regulation .04B</cite> amended effective August 24, 2009 (36:17 Md. R. 1312); October 17, 2011 (38:21 Md. R. 1276); January 7, 2027 (53:26 Md. R. 1420)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2014-09-29"><cite path="|08|02|19|.06">Regulation .06</cite> amended effective September 29, 2014 (41:19 Md. R. 1076)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2019-07-15"><cite path="|08|02|19|.06|D.">Regulation .06D</cite> amended effective July 15, 2019 (46:14 Md. R. 621)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2009-09-21"><cite path="|08|02|19|.06|E.">Regulation .06E</cite> adopted as an emergency provision effective July 16, 2009 (35:17 Md. R. 1309); adopted permanently effective September 21, 2009 (36:19 Md. R. 1435)</annotation>
@@ -528,5 +588,6 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-03-21"><cite path="|08|02|19|.07">Regulation .07</cite> adopted effective March 21, 2011 (38:6 Md. R. 394)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2011-10-17"><cite path="|08|02|19|.08">Regulation .08</cite> adopted effective October 17, 2011 (38:21 Md. R. 1276)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2021-03-22"><cite path="|08|02|19|.08">Regulation .08</cite> repealed effective March 22, 2021 (48:6 Md. R. 237)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|08|02|19|.08">Regulation .08</cite> adopted effective January 7, 2027 (53:26 Md. R. 1420)</annotation>
   </annotations>
 </container>

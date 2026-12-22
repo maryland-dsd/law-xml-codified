@@ -1,0 +1,152 @@
+<?xml version='1.0' encoding='utf-8'?>
+<container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <prefix>Chapter</prefix>
+  <num>11</num>
+  <heading>Access to School Property</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Purpose.</heading>
+    <text>These regulations establish appropriate procedures for controlling access to public schools, which must be safe and secure and are sensitive locations for immigration enforcement under <cite doc="Md. Code" path="gcp|2-104">Criminal Procedure, §2-104</cite>.2, Annotated Code of Maryland.</text>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-142-F" target-path="13A|02|11" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Definitions.</heading>
+    <para>
+      <num>A.</num>
+      <text>In this chapter, the following terms have the meanings indicated.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>“Immigration enforcement” has the meaning stated in <cite doc="Md. Code" path="gsg|6-111">State Government Article, §6-111, Annotated Code of Maryland</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Public school personnel” has the meaning stated in <cite doc="Md. Code" path="ged|7-1508">Education Article, §7-1508</cite>.1, Annotated Code of Maryland.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“School property” means buildings, land that surrounds the buildings, and vehicles, that are owned or leased by a local school system.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-142-F" target-path="13A|02|11" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="13A|02|11|.03">
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Authority to Control Access to School Property.</heading>
+    <para>
+      <num>A.</num>
+      <text>A local board of education, local superintendent of schools, school principal, school resource officer, or their designee may deny access to school property to a person who:</text>
+      <para>
+        <num>(1)</num>
+        <text>Is not a currently registered student or public school employee at the school, and who does not have lawful business to pursue at the school;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Is a currently registered student at the school who has been suspended or expelled, for the duration of the suspension or expulsion; or</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Acts in a manner that disrupts or disturbs the normal educational functions of the school.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>To maintain safety and security and prevent disruptions or disturbances, the principal or their designee may, consistent with local policy, designate:</text>
+      <para>
+        <num>(1)</num>
+        <text>Entry checkpoints;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Security screening protocols;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Hours of restricted access to school property; and</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>A secure-campus protocol.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Administrative personnel, authorized public school personnel, and the individuals identified in <cite path="13A|02|11|.03|A.">§A of this regulation</cite> shall demand and document identification and evidence of qualification from any person operating in an official capacity who desires to use or enter school property.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Public school personnel may not be used for purposes of or otherwise engage in immigration enforcement on school property consistent with <cite path="|13A|02|11|.04">Regulation .04 of this chapter</cite>.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-142-F" target-path="13A|02|11" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>Denial of Access to Sensitive Locations.</heading>
+    <para>
+      <num>A.</num>
+      <text>Public school personnel shall deny access to any portion of school property that requires a security screening or is not accessible to the general public to any individual seeking access for the purpose of federal immigration enforcement, unless:</text>
+      <para>
+        <num>(1)</num>
+        <text>The individual presents a valid warrant issued by a federal court; or</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Exigent circumstances exist.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Public school personnel shall immediately contact the local superintendent or their designee and legal counsel for the local school system if presented with:</text>
+      <para>
+        <num>(1)</num>
+        <text>A judicial warrant;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A judicial subpoena; or</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>A legal order to produce information or a document regarding a student, public school employee, or a student’s or a public school employee’s family or household for purposes of immigration enforcement.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>If immigration officers proceed into a private space without exigent circumstances or a judicial warrant or deny a request to consult with the local school system’s designated official, public school personnel shall:</text>
+      <para>
+        <num>(1)</num>
+        <text>State that they do not consent to the officers’ entry but should not block or impede their access; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Immediately notify the local superintendent or their designee and legal counsel for the local school system.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Each local school system shall adopt and publicly post an implementing policy that is consistent with applicable law, this regulation, and the guidance issued by the Attorney General pursuant to <cite doc="Md. Code" path="gsg|6-111">State Government Article, §6-111, Annotated Code of Maryland</cite>.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-142-F" target-path="13A|02|11" type="History" display="false"/>
+    </annotations>
+  </section>
+  <annotations>
+    <annotation managed="false" type="Authority" dest="container"><cite doc="Md. Code" path="gcp|2-104">Criminal Procedure Article, §2-104</cite>.2; Education Article, §§<cite doc="Md. Code" path="ged|2-205">2-205</cite>, <cite doc="Md. Code" path="ged|7-1508">7-1508</cite>.<cite doc="Md. Code" path="ged|1">1</cite>, and <cite doc="Md. Code" path="ged|26-102">26-102</cite>; <cite doc="Md. Code" path="gsg|6-111">State Government Article, §6-111, </cite>Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07">Effective date: January 7, 2027 (53:26 Md. R. 1422)</annotation>
+  </annotations>
+  <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-142-F" target-path="13A|02|11" type="History" display="false"/>
+</container>

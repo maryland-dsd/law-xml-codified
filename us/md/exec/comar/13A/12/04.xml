@@ -676,7 +676,7 @@
           <text>Option II:</text>
           <para>
             <num>(i)</num>
-            <text>Submit a master’s degree or higher and complete an out-of-State-approved program in school psychology, culminating a minimum of a 1,200-hour internship in school psychology; and</text>
+            <text>Submit a master’s degree or higher and complete an out-of-State-approved program in school psychology, culminating a minimum of a 1,200-hour internship in school psychology, with a minimum of 600 hours served in a school setting; and</text>
           </para>
           <para>
             <num>(ii)</num>
@@ -687,21 +687,31 @@
           <num>(c)</num>
           <text>Option III: Submit a valid Nationally Certified School Psychologist certificate issued by the National School Psychology Certification Board.</text>
         </para>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>School Psychology Interstate Licensure Compact.</text>
+      <para>
+        <num>(1)</num>
+        <text>An applicant for licensure as a school psychologist who holds a home state license from a member state of the School Psychology Interstate Licensure Compact is eligible for an equivalent Maryland license in accordance with Education Article, §§<cite doc="Md. Code" path="ged|25-401">25-401</cite>—<cite doc="Md. Code" path="ged|25-402">25-402</cite>, Annotated Code of Maryland.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>To renew an equivalent Maryland license, a licensee shall complete all of the following:</text>
         <para>
-          <num>(d)</num>
-          <text>Option IV:</text>
-          <para>
-            <num>(i)</num>
-            <text>Submit a master’s degree or higher from an institution of higher education; and</text>
-          </para>
-          <para>
-            <num>(ii)</num>
-            <text>Submit a valid professional license in school psychology from another state and verification of at least 27 months of effective performance as a school psychologist during the past 7 years, on the basis of which application is being made for a comparable Maryland license.</text>
-          </para>
+          <num>(a)</num>
+          <text>Renew the license issued by the licensee’s home state that is a member of the School Psychology Interstate Licensure Compact; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Complete an application for the renewal of the Maryland equivalent license.</text>
         </para>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-154-F" target-path="13A|12|04|.09" type="History" display="false"/>
+    </annotations>
   </section>
   <section>
     <prefix>Regulation</prefix>
@@ -1236,6 +1246,8 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-10-27"><cite path="|13A|12|04|.02|A.">Regulation .02A</cite> amended effective March 3, 2025 (52:4 Md. R. 220); October 27, 2025 (52:21 Md. R. 1025)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|12|04|.06">Regulation .06</cite> amended effective March 3, 2025 (52:4 Md. R. 220)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|12|04|.07|A.">Regulation .07A</cite> amended effective March 3, 2025 (52:4 Md. R. 220)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-07"><cite path="|13A|12|04|.09|B.">Regulation .09B</cite> amended effective January 7, 2026 (53:26 Md. R, X)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-01-07"><cite path="|13A|12|04|.09|C.">Regulation .09C</cite> adopted effective January 7, 2026 (53:26 Md. R, X)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-05-11"><cite path="|13A|12|04|.10|A.">Regulation .10A</cite> amended effective May 11, 2026 (53:9 Md. R. 414)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-23"><cite path="|13A|12|04|.11">Regulation .11</cite> amended effective November 23, 2026 (53:23 Md. R. 1168)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|12|04|.13|D.">Regulation .13D</cite> amended effective March 3, 2025 (52:4 Md. R. 220)</annotation>

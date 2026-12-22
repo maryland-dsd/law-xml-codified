@@ -804,7 +804,23 @@
       </para>
       <para>
         <num>(4)</num>
-        <text>Programs for Specialists. The Department shall approve specialists programs according to the national standards listed in <cite path="|13A|07|06|.03|A.">Regulation .03A of this chapter</cite>.</text>
+        <text>Programs for Specialists.</text>
+        <para>
+          <num>(a)</num>
+          <text>The Department shall approve specialists programs according to the national standards listed in <cite path="|13A|07|06|.03|A.">Regulation .03A of this chapter</cite>;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A program leading to licensure as a school psychologist shall require a candidate to:</text>
+          <para>
+            <num>(i)</num>
+            <text>Complete a minimum of 1,200 hours of supervised practicum of which at least 600 hours is completed in a school; and</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Pass an exam approved by the State Board of Education.</text>
+          </para>
+        </para>
       </para>
       <para>
         <num>(5)</num>
@@ -975,14 +991,22 @@
         </para>
         <para>
           <num>(c)</num>
-          <text>Enable teacher candidates to, beginning July 1, 2025, complete:</text>
+          <text>Enable teacher candidates to complete:</text>
           <para>
             <num>(i)</num>
-            <text>A nationally recognized and nationally scored portfolio-based assessment of teaching ability approved by the State Board of Education; or</text>
+            <text>A nationally recognized and nationally scored portfolio-based assessment of teaching ability approved by the State Board of Education;</text>
           </para>
           <para>
             <num>(ii)</num>
-            <text>A rigorous local school system teacher induction program that meets the requirements listed in <cite path="13A|07|06|.08|E.|(3)">§E(3) of this regulation</cite>.</text>
+            <text>A portfolio-based assessment of a teacher preparation program that has national accreditation or has been approved by the Department;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A rigorous local school system teacher induction program that meets the requirements listed in <cite path="13A|07|06|.08|E.|(3)">§E(3) of this regulation</cite>; or</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>The MSDE-Sponsored Registered Teacher Apprenticeship Program.</text>
           </para>
         </para>
       </para>
@@ -992,7 +1016,7 @@
       </para>
       <para>
         <num>(3)</num>
-        <text>A local school system induction program under <cite path="13A|07|06|.08|E.|(1)|(c)|(ii)">§E(1)(c)(ii) of this regulation</cite> shall:</text>
+        <text>A local school system induction program under <cite path="13A|07|06|.08|E.|(1)|(c)|(iii)">§E(1)(c)(iii) of this regulation</cite> shall:</text>
         <para>
           <num>(a)</num>
           <text>Be developed by the local school system, either independently or collaboratively with other local school systems;</text>
@@ -1027,7 +1051,9 @@
         <text>A locally developed portfolio established under <cite path="13A|07|06|.08|E.|(3)">§E(3) of this regulation</cite> may be used to meet a portion of the coursework requirements of the program.</text>
       </para>
     </para>
-    <annotations/>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-149-F" target-path="13A|07|06|.08" type="History" display="false"/>
+    </annotations>
   </section>
   <section cache:ref-path="13A|07|06|.09">
     <prefix>Regulation</prefix>
@@ -2038,6 +2064,8 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2024-04-01" discontinuity="true"><cite path="|13A|07|06|.01">Regulation .01</cite> repealed under Programs for Professionally Certified Personnel and new Regulations <cite path="|13A|07|06|.01">.01</cite>—<cite path="|13A|07|06|.15">.15</cite> adopted under Programs for Professionally Licensed Personnel effective April 1, 2024 (51:5 Md R. 229)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|07|06|.02|B.">Regulation .02B</cite> amended effective March 3, 2025 (52:4 Md. R. 219)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-07-21"><cite path="|13A|07|06|.03">Regulation .03</cite> amended effective July 21, 2025 (52:14 Md. R. 713)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|13A|07|06|.08|C.">Regulation .08C</cite> amended effective January 7, 2027 (53:26 Md. R. 1422)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2025-03-03"><cite path="|13A|07|06|.08|C.">Regulation .08C</cite>—F amended effective March 3, 2025 (52:4 Md. R. 219)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|13A|07|06|.08|E.">Regulation .08E</cite> amended effective January 7, 2027 (53:26 Md. R. 1422)</annotation>
   </annotations>
 </container>

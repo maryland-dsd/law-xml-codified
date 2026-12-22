@@ -5,7 +5,7 @@
   <heading>General</heading>
   <section cache:ref-path="36|07|01|.01">
     <prefix>Regulation</prefix>
-    <num>.01</num>
+    <num emergency="true">.01</num>
     <heading>Scope.</heading>
     <para>
       <num>A.</num>
@@ -76,7 +76,9 @@
       </para>
     </para>
     <annotations>
+      <annotation managed="false" type="Emergency Action">53:26 26-174-E (Regulations .01 &amp; .03) EMERGENCY ACTION IN EFFECT 11/27/2026 — 5/26/2027</annotation>
       <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-174-F" target-path="36|07|01|.01" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|emergency|26-174-E" target-path="36|07|01|.01" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -247,7 +249,7 @@
   </section>
   <section cache:ref-path="36|07|01|.03">
     <prefix>Regulation</prefix>
-    <num>.03</num>
+    <num emergency="true">.03</num>
     <heading>Repair and Replacement.</heading>
     <para>
       <num>A.</num>
@@ -318,17 +320,19 @@
       <text>An instant bingo machine serving as a replacement under <cite path="36|07|01|.03|A.">§A of this regulation</cite> may operate in the same manner as any instant bingo machine that was in operation by the licensee on February 28, 2008.</text>
     </para>
     <annotations>
+      <annotation managed="false" type="Emergency Action">53:26 26-174-E (Regulation .03) EMERGENCY ACTION IN EFFECT 11/27/2026 — 5/26/2027</annotation>
       <annotation app="2026-12-21" doc="Maryland Register, Volume 53, Issue 25" eff="2026-12-21" path="regulations|final|26-174-F" target-path="36|07|01|.03" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|emergency|26-174-E" target-path="36|07|01|.03" type="History" display="false"/>
     </annotations>
   </section>
   <annotations>
     <annotation managed="false" type="Authority" dest="container">Criminal Law Article, §§<cite doc="Md. Code" path="gcr|12-301">12-301</cite>.<cite doc="Md. Code" path="gcr|1">1</cite> and <cite doc="Md. Code" path="gcr|12-308">12-308</cite>; <cite doc="Md. Code" path="gsg|9-110">State Government Article, §9-110</cite>; Annotated Code of Maryland; Ch. 603, §6, <br/>Acts of 2012; Ch. 10, §23, Acts of 2018</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container">Effective date:</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2013-12-12">Regulations <cite path="|36|07|01|.01">.01</cite>—<cite path="|36|07|01|.03">.03</cite> adopted as an emergency provision effective August 26, 2013 (40:20 Md. R. 1650); adopted permanently effective December 12, 2013 (40:24 Md. R. 2019)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|01|.01">Regulation .01</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-08-13"><cite path="|36|07|01|.01|B.">Regulation .01B</cite> amended effective August 13, 2018 (45:16 Md. R. 776)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-27"><cite path="|36|07|01|.01|C.">Regulation .01C</cite> adopted as an emergency provision effective November 27, 2026 (53:26 Md. R. 1419)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2017-01-02"><cite path="|36|07|01|.03">Regulation .03</cite> amended effective January 2, 2017 (43:26 Md. R. 1450)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-08-13"><cite path="|36|07|01|.03|A.">Regulation .03A</cite> amended effective August 13, 2018 (45:16 Md. R. 776)</annotation>
-    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-12-21"><cite path="|36|07|01|.03|D.">Regulation .03D</cite> amended effective December 21, 2026 (53:25 Md. R. 1262)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-11-27"><cite path="|36|07|01|.03|D.">Regulation .03D</cite> adopted as an emergency provision effective November 27, 2026 (53:26 Md. R. 1419)</annotation>
   </annotations>
 </container>

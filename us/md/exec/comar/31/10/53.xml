@@ -1,0 +1,1227 @@
+<?xml version='1.0' encoding='utf-8'?>
+<container xmlns="https://open.law/schemas/library" xmlns:cache="https://open.law/schemas/cache" xmlns:citations="https://open.law/schemas/citations" xmlns:macro="https://open.law/schemas/macro" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsl="http://www.w3.org/1999/XSL/Transform" xmlns:codified="https://open.law/schemas/codified" xmlns:codify="https://open.law/schemas/codify" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <prefix>Chapter</prefix>
+  <num>53</num>
+  <heading>Coordination of Benefits</heading>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.01</num>
+    <heading>Purpose and Scope.</heading>
+    <para>
+      <num>A.</num>
+      <text>The purpose of this chapter is to:</text>
+      <para>
+        <num>(1)</num>
+        <text>Establish a uniform order of benefit determination under which plans pay claims;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Reduce duplication of benefits by permitting a reduction of the benefits to be paid by plans that, pursuant to rules established by this chapter, do not have to pay benefits first; and</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Provide greater efficiency in the processing of claims when an individual is covered under more than one plan.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>This chapter does not require carriers to use a coordination of benefits provision in a plan, but if a carrier includes in a plan any provision for the reduction of benefits payable because of other insurance, the provision for the reduction of benefits shall be consistent with the requirements of this chapter.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.02">
+    <prefix>Regulation</prefix>
+    <num>.02</num>
+    <heading>Definitions.</heading>
+    <para>
+      <num>A.</num>
+      <text>In this chapter, the following terms have the meanings indicated.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Terms Defined.</text>
+      <para>
+        <num>(1)</num>
+        <text>Allowable Expense.</text>
+        <para>
+          <num>(a)</num>
+          <text>“Allowable expense” means any health care expense, including coinsurance or copayments and without reduction for any applicable deductible, that is covered in full or in part by any of the plans covering the individual.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“Allowable expense” does not include:</text>
+          <para>
+            <num>(i)</num>
+            <text>If a plan is advised by a covered individual that all plans covering the individual are high-deductible health plans and the individual intends to contribute to a health savings account established in accordance with §223 of the Internal Revenue Code of 1986, the primary high-deductible health plan's deductible, except for any health care expense incurred that may not be subject to the deductible as described in §223(c)(2)(C) of the Internal Revenue Code of 1986;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>An expense or a portion of an expense that is not covered by any of the plans;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>An expense that a provider by law or in accordance with a contractual agreement is prohibited from charging a covered individual;</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>If an individual is confined in a private hospital room, the difference between the cost of a semi-private room in the hospital and the private room, unless one of the plans provides coverage for private hospital room expenses;</text>
+          </para>
+          <para>
+            <num>(v)</num>
+            <text>If an individual is covered by 2 or more plans that compute their benefit payments on the basis of usual and customary fees or relative value schedule reimbursement or other similar reimbursement methodology, any amount charged by the provider in excess of the highest reimbursement amount for a specified benefit; and</text>
+          </para>
+          <para>
+            <num>(vi)</num>
+            <text>If an individual is covered by 2 or more plans that provide benefits or services on the basis of negotiated fees, any amount in excess of the highest of the negotiated fees.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>“Birthday” means the month and day of an individual's birth in a calendar year and does not include the year in which the individual is born.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>“Carrier” means:</text>
+        <para>
+          <num>(a)</num>
+          <text>An insurer;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A nonprofit health service plan;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>A health maintenance organization; or</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>A dental plan organization.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Claim.</text>
+        <para>
+          <num>(a)</num>
+          <text>“Claim” means a request that benefits of a plan be provided or paid.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“Claim” includes benefits that are in the form of:</text>
+          <para>
+            <num>(i)</num>
+            <text>Services, including supplies:</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Payment for all or a portion of the expenses incurred;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A combination of §B(4)(b)(i) and (ii) of this regulation; or</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>An indemnification.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>“Closed panel plan” means a plan that provides health benefits to covered individuals primarily in the form of services through a panel of providers that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Have contracted with or are employed by the plan; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Excludes benefits for services provided by non-panel providers, except for the following:</text>
+          <para>
+            <num>(i)</num>
+            <text>For a health maintenance organization (HMO) contract, covered services as described at Health-General Article, §19-701(d), Annotated Code of Maryland;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>For a plan offered in accordance with <cite doc="Md. Code" path="gin|14-205">Insurance Article, §14-205</cite>.1, Annotated Code of Maryland, that conditions payment of benefits on the use of preferred providers (also referred to as an “exclusive provider organization” or “EPO”), covered services as described at Insurance Article, §§<cite doc="Md. Code" path="gin|14-205">14-205</cite>.<cite doc="Md. Code" path="gin|1">1</cite>(a)(<cite doc="Md. Code" path="gin|1">1</cite>)—(3), Annotated Code of Maryland; and</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>For a dental plan organization (DPO), covered services in the event of an emergency or an authorized referral by a member of the provider panel.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>“Closed panel plan” includes:</text>
+          <para>
+            <num>(i)</num>
+            <text>A HMO plan offered in accordance with Health-General Article; Title 19, Subtitle 7, Annotated Code of Maryland;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>A preferred provider (EPO) plan offered in accordance with <cite doc="Md. Code" path="gin|14-205">Insurance Article, §14-205</cite>.1, Annotated Code of Maryland; or</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A DPO plan offered in accordance with <cite doc="Md. Code" path="gin">Insurance Article, Title 14, Subtitle 4, Annotated Code of Maryland</cite>;</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>“Complying plan” means a plan that has coordination of benefit determination rules that comply with this chapter.</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>“Consolidated Omnibus Budget Reconciliation Act of 1985” or “COBRA” means coverage provided under a right of continuation pursuant to federal law.</text>
+      </para>
+      <para>
+        <num>(8)</num>
+        <text>“Coordination of benefits” or “COB” means a provision establishing an order in which plans pay their claims, and permitting secondary plans to reduce their benefits so that the combined benefits of all plans do not exceed total allowable expenses.</text>
+      </para>
+      <para>
+        <num>(9)</num>
+        <text>“Custodial parent” means:</text>
+        <para>
+          <num>(a)</num>
+          <text>The parent awarded custody of a child by a court decree; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>In the absence of a court decree, the parent with whom the child resides more than one half of the calendar year without regard to any temporary visitation.</text>
+        </para>
+      </para>
+      <para>
+        <num>(10)</num>
+        <text>Group-type Contract.</text>
+        <para>
+          <num>(a)</num>
+          <text>“Group-type contract” means a contract that is not available to the general public and is obtained and maintained only because of membership in or a connection with a particular organization or group, including blanket coverage.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“Group-type contract” does not include an individually underwritten and issued guaranteed renewable policy even if the policy is purchased through payroll deduction at a premium savings to the insured or member.</text>
+        </para>
+      </para>
+      <para>
+        <num>(11)</num>
+        <text>“High-deductible health plan” has the meaning given the term under §223 of the Internal Revenue Code of 1986, as amended by the Medicare Prescription Drug, Improvement and Modernization Act of 2003.</text>
+      </para>
+      <para>
+        <num>(12)</num>
+        <text>Hospital Indemnity Benefits.</text>
+        <para>
+          <num>(a)</num>
+          <text>“Hospital indemnity benefits” means benefits not related to expenses incurred.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“Hospital indemnity benefits” does not include reimbursement-type benefits even if they are designed or administered to give the covered individual the right to elect indemnity-type benefits at the time of claim.</text>
+        </para>
+      </para>
+      <para>
+        <num>(13)</num>
+        <text>“Intensive care policy” means a health insurance policy that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Is individually underwritten;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Is guaranteed renewable;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>provides benefits only for treatment received in the specifically designated facility of a hospital that provides the highest level of care and is restricted to patients who are physically and critically ill or injured; and</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>does not provide benefits on an expense-incurred basis.</text>
+        </para>
+      </para>
+      <para>
+        <num>(14)</num>
+        <text>“Non-complying plan” means a plan that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Is excess to other plans;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Is always secondary to other plans; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Uses order of benefit determination rules that are inconsistent with those contained in this chapter.</text>
+        </para>
+      </para>
+      <para>
+        <num>(15)</num>
+        <text>Plan.</text>
+        <para>
+          <num>(a)</num>
+          <text>“Plan” means a form of coverage with which coordination is allowed.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>“Plan” includes:</text>
+          <para>
+            <num>(i)</num>
+            <text>Group and nongroup insurance contracts and subscriber contracts;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Uninsured arrangements of group or group-type coverage;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>Group and nongroup coverage through closed panel plans;</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>Group-type contracts;</text>
+          </para>
+          <para>
+            <num>(v)</num>
+            <text>The medical care components of long-term care contracts, such as skilled nursing care;</text>
+          </para>
+          <para>
+            <num>(vi)</num>
+            <text>Medicare or other governmental benefits, as permitted by law, except as provided in <cite path="31|10|53|.02|B.|(15)|(c)|(ix)">§B(15)(c)(ix) of this regulation</cite>; and</text>
+          </para>
+          <para>
+            <num>(vii)</num>
+            <text>Group and non-group insurance contracts and subscriber contracts that pay or reimburse for the cost of dental care.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>“Plan” does not include:</text>
+          <para>
+            <num>(i)</num>
+            <text>Hospital indemnity coverage benefits or other fixed indemnity coverage;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Accident only coverage;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A specified disease policy;</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>Specified accident coverage;</text>
+          </para>
+          <para>
+            <num>(v)</num>
+            <text>Limited benefit health coverage, as defined under Maryland law;</text>
+          </para>
+          <para>
+            <num>(vi)</num>
+            <text>An intensive care policy;</text>
+          </para>
+          <para>
+            <num>(vii)</num>
+            <text>School accident-type coverages that cover students for accidents only, including athletic injuries, either on a twenty-four hour basis or on a “to and from school” basis;</text>
+          </para>
+          <para>
+            <num>(viii)</num>
+            <text>Benefits provided in long-term care insurance policies for non-medical services;</text>
+          </para>
+          <para>
+            <num>(ix)</num>
+            <text>A Medicare supplement policy;</text>
+          </para>
+          <para>
+            <num>(x)</num>
+            <text>A state plan under Medicaid;</text>
+          </para>
+          <para>
+            <num>(xi)</num>
+            <text>A governmental plan, which, by law, provides benefits that are in excess of those of any private insurance plan or other nongovernmental plan; or</text>
+          </para>
+          <para>
+            <num>(xii)</num>
+            <text>Personal injury protection benefits under a motor vehicle liability insurance policy.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(16)</num>
+        <text>“Policyholder” means the primary insured or member named in a non-group insurance policy.</text>
+      </para>
+      <para>
+        <num>(17)</num>
+        <text>“Primary plan” means a plan whose benefits for an individual's health care coverage must be determined without taking the existence of any other plan into consideration.</text>
+      </para>
+      <para>
+        <num>(18)</num>
+        <text>“Secondary plan” means a plan that is not a primary plan.</text>
+      </para>
+      <para>
+        <num>(19)</num>
+        <text>“Specified disease policy” means a health insurance policy that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Is individually underwritten;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Is guaranteed renewable;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Provides benefits only for:</text>
+          <para>
+            <num>(i)</num>
+            <text>A disease or diseases specified in the policy or for a treatment unique to a specified disease or diseases; or</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>Additional benefits for a disease or diseases specified in the policy or for treatment unique to a specified disease or diseases; and</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Does not provide benefits on an expense-incurred basis.</text>
+        </para>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.03">
+    <prefix>Regulation</prefix>
+    <num>.03</num>
+    <heading>Application of Definitions Used in Coordination of Benefits Provisions.</heading>
+    <para>
+      <num>A.</num>
+      <text>A carrier shall define the terms used in a coordination of benefits provision in a manner that is consistent with the definitions found in <cite path="|31|10|53|.02">Regulation .02 of this chapter</cite>.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Allowable Expense Definition in Contract.</text>
+      <para>
+        <num>(1)</num>
+        <text>A carrier shall specify in its allowable expense definition that:</text>
+        <para>
+          <num>(a)</num>
+          <text>Except as provided in <cite path="31|10|53|.03|B.|(1)|(b)">§B(1)(b) of this regulation</cite>, if an individual is covered by one plan that calculates its benefits or services on the basis of usual and customary fees or relative value schedule reimbursement or other similar reimbursement methodology and another plan that provides its benefits or services on the basis of negotiated fees, the primary plan's payment arrangement shall be the allowable expense for all plans.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If the provider has contracted with the secondary plan to provide the benefit or service for a specific negotiated fee or payment amount that is different than the primary plan's payment arrangement and if the provider's contract permits, that negotiated fee or payment shall be the allowable expense used by the secondary plan to determine its benefits.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The definition of “allowable expense” may exclude certain types of coverage or benefits such as dental care, vision care, prescription drug, or hearing aids.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>A plan that limits the application of COB to certain coverages or benefits may limit the definition of “allowable expense” in its contract to expenses that are similar to the expenses that it covers.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>When COB is restricted to specific coverages or benefits in a contract, the definition of “allowable expense” shall include similar expenses to which COB applies.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>When a plan provides benefits in the form of services, the reasonable cash value of each service will be considered an allowable expense and a benefit paid.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>The amount of the reduction may be excluded from allowable expense when a covered individual’s benefits are reduced under a primary plan because the covered individual:</text>
+        <para>
+          <num>(a)</num>
+          <text>Does not comply with the plan provisions concerning second surgical opinions or precertification of admissions or services; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Has a lower benefit because the covered individual did not use a preferred provider.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Plan Definition in Contract.</text>
+      <para>
+        <num>(1)</num>
+        <text>If separate parts of a plan for members of a group are provided through alternative contracts that are intended to be part of a coordinated package of benefits, the definition of plan shall indicate that:</text>
+        <para>
+          <num>(a)</num>
+          <text>The separate parts of the plan shall be considered one plan; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>There is no coordination of benefits among the separate parts of the plan.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If a plan coordinates benefits, its contract shall state the types of coverage that will be considered in applying the COB provision of that contract.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Whether the contract uses the term “plan” or some other term such as “program,” the contractual definition may not be broader than the definition of “plan” in this chapter.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>If the definition of “plan” in the contract includes Medicare or other governmental benefits, that part of the plan definition may be limited to the hospital, medical, and surgical benefits of the governmental program.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>The reference to long-term care insurance for non-medical services in the definition of “plan” includes:</text>
+        <para>
+          <num>(a)</num>
+          <text>Personal care;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Adult day care;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Homemaker services;</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>Assistance with activities of daily living;</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>Respite care;</text>
+        </para>
+        <para>
+          <num>(f)</num>
+          <text>Custodial care; and</text>
+        </para>
+        <para>
+          <num>(g)</num>
+          <text>Contracts that pay a fixed daily benefit without regard to expenses incurred or the receipt of services.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Primary Plan Definition in Contract.</text>
+      <para>
+        <num>(1)</num>
+        <text>A definition of “plan” used in a carrier’s contract shall indicate that a plan is primary if:</text>
+        <para>
+          <num>(a)</num>
+          <text>The plan has no order of benefit determination rules, or its rules differ from those permitted by this chapter; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>All plans that cover the individual use the order of benefit determination rules required by this chapter and, under those rules, the plan determines its benefits first.</text>
+        </para>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.04">
+    <prefix>Regulation</prefix>
+    <num>.04</num>
+    <heading>Use of Model COB Contract Provision.</heading>
+    <para>
+      <num>A.</num>
+      <text>The model text set forth in <cite path="|31|10|53|.11">Regulation .11 of this chapter</cite>:</text>
+      <para>
+        <num>(1)</num>
+        <text>Contains a model COB provision for use in carrier’s contracts; and</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The use of this model COB provision is subject to the provisions of §§B—D of this regulation, and to the provisions of Regulations .05 and .06 of this chapter.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Use of the Model COB Contract Provision.</text>
+      <para>
+        <num>(1)</num>
+        <text>A carrier is not required to use the specific words and format of the COB Contract provision contained in <cite path="|31|10|53|.11">Regulation .11 of this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A carrier may make changes to the COB provision contained in <cite path="|31|10|53|.11">Regulation .11 of this chapter</cite> to:</text>
+        <para>
+          <num>(a)</num>
+          <text>Fit the language and style of the rest of the contract; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Reflect differences among plans that provide services, that pay benefits for expenses incurred, and that indemnify.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Other than allowed in (2) above, a carrier may not make changes to the COB provision contained in <cite path="|31|10|53|.11">Regulation .11 of this chapter</cite>.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>A COB provision may not be used that permits a plan to reduce its benefits on the basis that:</text>
+      <para>
+        <num>(1)</num>
+        <text>Another plan exists and the covered individual did not enroll in that plan;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>An individual is or could have been covered under another plan, except with respect to Part B of Medicare; or</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>An individual has elected an option under another plan providing a lower level of benefits than another option that could have been elected.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>A plan may not contain a provision that its benefits are “always excess” or “always secondary,” except in accordance with the rules permitted by this chapter.</text>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>Closed Panel Plans.</text>
+      <para>
+        <num>(1)</num>
+        <text>Generally, under the terms of a closed panel plan, benefits are not payable if the covered individual does not use the services of a closed panel provider, except as provided for in <cite path="|31|10|53|.01|B.|(5)|(b)">Regulation .01B(5)(b) of this chapter</cite>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Except as described in §E(3) and (4) of this regulation, coordination of benefits does not occur if a covered individual is enrolled in two or more closed panel plans and obtains services from a provider in one of the closed panel plans because the other closed panel plan (the one whose providers were not used) has no liability.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Coordination of benefits may occur during the plan year when the covered individual receives emergency services that would be covered by both closed panel plans.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>If coordination of benefits occurs as described in <cite path="31|10|53|.04|E.|(3)">§E(3) of this regulation</cite>, the secondary plan shall use the provisions of <cite path="|31|10|53|.07">Regulation .07 of this chapter</cite> to determine the amount it must pay for the benefit.</text>
+      </para>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>A plan may not use a COB provision, or any other provision that allows it to reduce its benefits with respect to any other coverage the covered individual may have that does not meet the definition of “plan” under Regulation .02B(15) or is inconsistent with <cite path="|31|10|53|.03|C.">Regulation .03C of this chapter</cite>.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.05">
+    <prefix>Regulation</prefix>
+    <num>.05</num>
+    <heading>Rules for Coordination of Benefits.</heading>
+    <para>
+      <num>A.</num>
+      <text>When an individual is covered by two or more plans, the rules for determining the order of benefit payments are set forth in §§B—D of this regulation and <cite path="|31|10|53|.06">Regulation .06 of this chapter</cite>.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Payment by Primary Plans and Secondary Plans.</text>
+      <para>
+        <num>(1)</num>
+        <text>The primary plan shall pay or provide its benefits as if the secondary plan or plans did not exist.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If the primary plan is a closed panel plan and the secondary plan is not a closed panel plan, the secondary plan shall pay or provide benefits as if it were the primary plan when a covered individual uses a non-panel provider, except for under the following circumstances:</text>
+        <para>
+          <num>(a)</num>
+          <text>If the closed panel plan is a HMO, the HMO will be the primary plan if it is determined the service received from the non-panel provider is a covered service in accordance with Health-General Article, §19-701(d), Annotated Code of Maryland. The non-panel provider will be reimbursed in accordance with Health-General Article, §19-710.1, Annotated Code of Maryland;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If the closed panel plan is an EPO, the EPO will be the primary plan if it is determined the service received from the non-panel provider is a covered service in accordance with Insurance Article, §§<cite doc="Md. Code" path="gin|14-205">14-205</cite>.<cite doc="Md. Code" path="gin|1">1</cite>(a)(<cite doc="Md. Code" path="gin|1">1</cite>)—(3), Annotated Code of Maryland; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>If the closed panel plan is a DPO, the DPO will be the primary plan if it is determined the service received from the non-panel provider is a covered emergency service or is the result of an authorized referral.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Multiple Contracts Providing Coordinated Coverage.</text>
+        <para>
+          <num>(a)</num>
+          <text>When multiple contracts providing coordinated coverage are treated as a single plan under this chapter, Regulations .05 and .06 of this chapter apply only to the plan as a whole, and coordination among the component contracts is governed by the terms of the contracts.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If more than one carrier pays or provides benefits under the plan, the carrier designated as primary within the plan shall be responsible for the plan’s compliance with this chapter.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>Rules When More Than One Secondary Plan Exists.</text>
+        <para>
+          <num>(a)</num>
+          <text>If an individual is covered by more than one secondary plan, the order of benefit determination rules of this chapter decide the order in which secondary plans benefits are determined in relation to each other.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Each secondary plan shall take into consideration the benefits of the primary plan or plans and the benefits of any other plan, which under this chapter, has its benefits determined before those of that secondary plan.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Plans Having Order of Benefit Determination Provisions Inconsistent With This Chapter.</text>
+      <para>
+        <num>(1)</num>
+        <text>Except as provided in <cite path="31|10|53|.05|C.|(2)">§C(2) of this regulation</cite>, a plan that does not contain order of benefit determination provisions that are consistent with this chapter is always the primary plan unless the provisions of both plans, regardless of the provisions of this subsection, state that the complying plan is primary.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Coverage that is obtained by virtue of membership in a group and designed to supplement a part of a basic package of benefits may provide that the supplementary coverage shall be excess to any other parts of the plan provided by the contract holder.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Examples of the supplementary coverage described in <cite path="31|10|53|.05|C.|(2)">§C(2) of this regulation</cite> include:</text>
+        <para>
+          <num>(a)</num>
+          <text>Major medical coverages that are superimposed over base plan hospital and surgical benefits; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Insurance type coverages that are written in connection with a closed panel plan to provide out-of-network benefits.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>A plan may take into consideration the benefits paid or provided by another plan only when, under the rules of this chapter, it is secondary to that other plan.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.06">
+    <prefix>Regulation</prefix>
+    <num>.06</num>
+    <heading>Order of Benefit Determination.</heading>
+    <para>
+      <num>A.</num>
+      <text>A plan determines its order of benefits using the first of the rules listed in §§B—G of this regulation that applies.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Non-Dependent or Dependent.</text>
+      <para>
+        <num>(1)</num>
+        <text>Subject to <cite path="31|10|53|.06|B.|(2)">§B(2) of this regulation</cite>, the plan that covers the individual other than as a dependent, such as an employee, member, subscriber, policyholder, or retiree, is the primary plan and the plan that covers the individual as a dependent is the secondary plan.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If the individual is a Medicare beneficiary, the order of the benefits is reversed from the rule described in <cite path="31|10|53|.06|B.|(1)">§B(1) of this regulation</cite> so that the plan covering the individual as an employee, member subscriber, policyholder or retiree is the secondary plan and the other plan covering the individual as a dependent is the primary plan if, as a result of the provisions of Title XVIII of the Social Security Act and implementing regulations, Medicare is:</text>
+        <para>
+          <num>(a)</num>
+          <text>Secondary to the plan covering the individual as a dependent; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Primary to the plan covering the individual as other than a dependent, such as a retired employee.</text>
+        </para>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>Dependent Child Covered Under More Than One Plan.</text>
+      <para>
+        <num>(1)</num>
+        <text>Unless there is a court decree stating otherwise, plans covering a dependent child shall determine the order of benefits as described in §C(2)—(4) of this regulation.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>For a dependent child whose parents are married or are living together, whether or not they have ever been married:</text>
+        <para>
+          <num>(a)</num>
+          <text>The plan of the parent whose birthday falls earlier in the calendar year is the primary plan; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If both parents have the same birthday, the plan that has covered the parent longest is the primary plan.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>For a dependent child whose parents are divorced or separated or are not living together, whether or not they have ever been married:</text>
+        <para>
+          <num>(a)</num>
+          <text>If a court decree states that one of the parents is responsible for the dependent child’s health care expenses or health care coverage and the plan of that parent has actual knowledge of those terms, that plan is primary;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If the parent the court decree states is responsible for the dependent child’s health care expenses or health care coverage has no health care coverage for the dependent child’s health care expenses, but that parent’s spouse does, that parent’s spouse’s plan is the primary plan, except that this <cite path="31|10|53|.06|C.|(3)|(b)">§C(3)(b) of this regulation</cite> shall not apply with respect to any plan year during which benefits are paid or provided before the entity has actual knowledge of the court decree provision;</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>If a court decree states that both parents are responsible for the dependent child’s health care expenses or health care coverage, the provisions of <cite path="31|10|53|.06|C.|(2)">§C(2) of this regulation</cite> shall determine the order of benefits;</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>If a court decree states that the parents have joint custody without specifying that one parent has responsibility for the health care expenses or health care coverage of the dependent child, the provisions of <cite path="31|10|53|.06|C.|(2)">§C(2) of this regulation</cite> shall determine the order of benefits; or</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>If there is no court decree allocating responsibility for the child's health care expenses or health care coverage, the order of benefit for the child shall be as follows:</text>
+          <para>
+            <num>(i)</num>
+            <text>The plan covering the custodial parent;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>The plan covering the custodial parent's spouse;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>The plan covering the non-custodial parent; and</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>The plan covering the non-custodial parent's spouse.</text>
+          </para>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>For a dependent child covered under more than one plan of individuals who are not the parents of the child, the order of benefits shall be determined, as applicable, under §C(2) or (3) of this regulation as if those individuals were parents of the child.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>For a dependent child who has coverage under either or both of their parents’ plans and also has their own coverage as a dependent under a spouse’s plan, the order of benefits shall be determined in accordance with <cite path="31|10|53|.06|F.">§F of this regulation</cite>.</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>In the event the dependent child’s coverage under their spouse’s plan began on the same date as the dependent child’s coverage under either or both of their parents’ plans, the other of benefits shall be determined by applying the provisions of <cite path="31|10|53|.06|C.|(2)">§C(2) of this regulation</cite> to the dependent child’s parent or parents and the dependent child’s spouse.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Active Employee or Retired or Laid-Off Employee.</text>
+      <para>
+        <num>(1)</num>
+        <text>The plan that covers an individual as an active employee or the dependent of an active employee is the primary plan.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The plan covering the same individual described in <cite path="31|10|53|.06|D.|(1)">§D(1) of this regulation</cite> as a retired or laid-off employee or as a dependent of a retired or laid-off individual is the secondary plan.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>If the other plan does not have the rules described in §D(1) and (2) of this regulation, and as a result, the plans do not agree on the order of benefits, the rules described in §D(1) and (2) of this regulation are ignored.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>The rules described in §D(1) and (2) of this regulation do not apply if the rule in <cite path="31|10|53|.06|B.">§B of this regulation</cite> can determine the order of benefits.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>COBRA or State Continuation Coverage.</text>
+      <para>
+        <num>(1)</num>
+        <text>If an individual whose coverage is provided pursuant to COBRA or under a right of continuation pursuant to state or other federal law is covered under another plan, the plan covering the individual as an employee, member, subscriber, or retiree, or as the dependent of an employee, member, subscriber, or retiree is the primary plan, and the plan covering that same individual pursuant to COBRA or under a right of continuation pursuant to state or other federal law is the secondary plan.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If the other plan does not have the rule described in <cite path="31|10|53|.06|E.|(1)">§E(1) of this regulation</cite>, and if, as a result, the plans do not agree on the order of benefits, the rule described in <cite path="31|10|53|.06|E.|(1)">§E(1) of this regulation</cite> is ignored.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The rule described in <cite path="31|10|53|.06|E.|(1)">§E(1) of this regulation</cite> does not apply if the rule described in <cite path="31|10|53|.06|B.">§B of this regulation</cite> can determine the order of benefits.</text>
+      </para>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>Longer or Shorter Length of Coverage.</text>
+      <para>
+        <num>(1)</num>
+        <text>If the rules set forth in §§B—E of this regulation do not determine the order of benefits:</text>
+        <para>
+          <num>(a)</num>
+          <text>The plan that covered the individual for the longer period of time is the primary plan; and</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>The plan that covered the individual for the shorter period of time is the secondary plan.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>To determine the length of time an individual has been covered under a plan, two successive plans shall be treated as one if the covered individual was eligible under the second plan within 24 hours after coverage under the first plan ended.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>The start of a new plan does not include:</text>
+        <para>
+          <num>(a)</num>
+          <text>A change in the amount or scope of a plan’s benefits;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>A change in the entity that pays, provides, or administers the plan’s benefits; or</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>A change from one type of plan to another, such as, from a single employer plan to a multiple employer plan.</text>
+        </para>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>The individual’s length of time covered under a plan is measured from the individual's first date of coverage under that plan.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>If the individual’s first date of coverage under a plan is not readily available for a group plan, the date the individual first became a member of the group shall be used as the date from which to determine the length of time the individual’s coverage under the present plan has been in force.</text>
+      </para>
+    </para>
+    <para>
+      <num>G.</num>
+      <text>If none of the rules described in §§B—F of this regulation determines the order of benefits, the allowable expenses shall be shared equally between the plans.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.07">
+    <prefix>Regulation</prefix>
+    <num>.07</num>
+    <heading>Procedure to Calculate Benefits and Pay a Claim for Secondary Plans.</heading>
+    <para>
+      <num>A.</num>
+      <text>In determining the amount to be paid on a claim by the secondary plan, should the plan wish to coordinate benefits, the secondary plan shall calculate the benefits it would have paid on the claim in the absence of other health coverage and apply that calculated amount to any allowable expense under its plan that is unpaid by the primary plan.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>The secondary plan may reduce its payment as calculated under <cite path="31|10|53|.07|A.">§A of this regulation</cite> by the amount so that, when combined with the amount paid by the primary plan, the total benefits paid or provided by all plans for the claim do not exceed 100 percent of the total allowable expense for that claim.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>In addition to paying benefits as described in §§A—B of this regulation, the secondary plan shall credit to its plan deductible any amounts it would have credited to its deductible in the absence of other health care coverage.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.08</num>
+    <heading>Notice to Covered Individuals.</heading>
+    <text>A plan shall, in its explanation of benefits provided to covered individuals, include the following language, “If you are covered by more than one health benefit plan, you should file all your claims with each plan.”</text>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section cache:ref-path="31|10|53|.09">
+    <prefix>Regulation</prefix>
+    <num>.09</num>
+    <heading>Miscellaneous Provisions.</heading>
+    <para>
+      <num>A.</num>
+      <text>A secondary plan that provides benefits in the form of services may recover the reasonable cash value of the services from the primary plan, to the extent that benefits for the services are covered by the primary plan and have not already been paid or provided by the primary plan. Nothing in this <cite path="31|10|53|.09|A.">§A of this regulation</cite> shall be interpreted to require a plan to reimburse a covered individual in cash for the value of services provided by a plan that provides benefits in the form of services.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>Rules When Non-Complying Plan is Involved.</text>
+      <para>
+        <num>(1)</num>
+        <text>A plan with order of benefit determination rules that comply with this chapter (“complying plan”) may coordinate its benefits with a plan that is “excess” or “always secondary” or that uses order of benefit determination rules that are inconsistent with those contained in this chapter (“non-complying plan”) on the following basis:</text>
+        <para>
+          <num>(a)</num>
+          <text>If the complying plan is the primary plan, it shall pay or provide its benefits first;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>If the complying plan is the secondary plan, it shall pay or provide its benefits first, but the amount of the benefits payable shall be determined as if the complying plan were the secondary plan. In such a situation, the payment shall be the limit of the complying plan’s liability.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>If the non-complying plan does not provide the information needed by the complying plan to determine its benefits within a reasonable time after the non-complying plan is requested to do so, the complying plan shall assume that the benefits of the non-complying plan are identical to its own, and shall pay its benefits accordingly. If, within 2 years of payment, the complying plan receives information as to the actual benefits of the non-complying plan, the complying plan shall adjust payments accordingly.</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If the non-complying plan reduces its benefits so that the covered individual receives less in benefits than the covered individual would have received had the complying plan paid or provided its benefits as the secondary plan and the non-complying plan paid or provided its benefits as the primary plan, and governing state law allows the right of subrogation as described in <cite path="31|10|53|.09|B.|(3)">§B(3) of this regulation</cite>, then the complying plan shall advance to the covered individual or on behalf of the covered individual an amount equal to the difference.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>In no event shall the complying plan advance more than the complying plan would have paid had it been the primary plan less any amount it previously paid for the same expense or service. In consideration of the advance, the complying plan shall be subrogated to all rights of the covered individual against the non-complying plan. The advance by the complying plan shall also be without prejudice to any claim it may have against a non-complying plan in the absence of subrogation.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>COB Provisions and Subrogation Provisions.</text>
+      <para>
+        <num>(1)</num>
+        <text>A COB provision differs from a subrogation provision.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Provisions for COB or for subrogation may be included in health care benefits contracts without compelling the inclusion or exclusion of the other.</text>
+      </para>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>If the plans cannot agree on the order of benefits within 30 calendar days after the plans have received all of the information needed to pay the claim, the plans shall immediately pay the claim in equal shares and determine their relative liabilities following payment, except that no plan shall be required to pay more than it would have paid had it been the primary plan.</text>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.10</num>
+    <heading>Effective Date for Existing Contracts.</heading>
+    <para>
+      <num>A.</num>
+      <text>A contract that provides health care benefits and that was issued before the effective date of this chapter shall be brought into compliance with this chapter by:</text>
+      <para>
+        <num>(1)</num>
+        <text>The later of:</text>
+        <para>
+          <num>(a)</num>
+          <text>The first anniversary date or renewal date of the contract that occurs after the effective date of this chapter; or</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Twelve months following the effective date of this chapter; or</text>
+        </para>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>The expiration of any applicable collectively bargained contract pursuant to which the contract of health care benefits was written.</text>
+      </para>
+    </para>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <section>
+    <prefix>Regulation</prefix>
+    <num>.11</num>
+    <heading>Model COB Contract Provision.</heading>
+    <text>The model coordination of benefits provision referenced in <cite path="|31|10|53|.04|A.">Regulation .04A of this chapter</cite> shall read as follows:</text>
+    <text class="center">COORDINATION OF THIS CONTRACT’S BENEFITS WITH OTHER BENEFITS</text>
+    <text>The Coordination of Benefits (COB) provision applies when an individual has health care coverage under more than one <strong>Plan</strong>. <strong>Plan</strong> is defined below.</text>
+    <text>The order of benefit determination rules govern the order in which each <strong>Plan</strong> will pay a claim for benefits. The <strong>Plan</strong> that pays first is called the <strong>Primary plan</strong>. The <strong>Primary plan</strong> must pay benefits in accordance with its policy terms without regard to the possibility that another <strong>Plan</strong> may cover some expenses. The <strong>Plan</strong> that pays after the <strong>Primary plan</strong> is the <strong>Secondary plan</strong>. The <strong>Secondary plan </strong>may reduce the benefits it pays so that payments from all <strong>Plans</strong> do not exceed 100% of the total <strong>Allowable expense</strong>.</text>
+    <text>
+      <strong>DEFINITIONS</strong>
+    </text>
+    <para>
+      <num>A.</num>
+      <text>A <strong>Plan</strong> is any of the following that provides benefits or services for medical or dental care or treatment. If separate contracts are used to provide coordinated coverage for members of a group, the separate contracts are considered parts of the same plan and there is no COB among those separate contracts.</text>
+      <para>
+        <num>(1)</num>
+        <text><strong>Plan </strong>includes: group and non-group insurance contracts, health maintenance organization (HMO) contracts, closed panel plans or other forms of group or group-type coverage (whether insured or uninsured); medical care components of long-term care contracts, such as skilled nursing care; and Medicare or any other federal governmental plan, as permitted by law.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text><strong>Plan</strong> does not include: hospital indemnity coverage or other fixed indemnity coverage; accident only coverage; a specified disease policy; specified accident coverage; limited benefit health coverage, as defined under Maryland law; an intensive care policy; school accident type coverage; benefits for non-medical components of long-term care policies; Medicare supplement policies; Medicaid policies; coverage under other federal governmental plans, unless permitted by law; or personal injury protection benefits under a motor vehicle liability insurance policy.</text>
+        <text>Each contract for coverage under (1) or (2) is a separate <strong>Plan</strong>. If a <strong>Plan</strong> has two parts and COB rules apply only to one of the two, each of the parts is treated as a separate <strong>Plan</strong>.</text>
+      </para>
+    </para>
+    <para>
+      <num>B.</num>
+      <text><strong>This plan</strong> means, in a <strong>COB</strong> provision, the part of the contract providing the health care benefits to which the <strong>COB</strong> provision applies and which may be reduced because of the benefits of other plans. Any other part of the contract providing health care benefits is separate from this plan. A contract may apply one <strong>COB</strong> provision to certain benefits, such as dental benefits, coordinating only with similar benefits, and may apply another <strong>COB</strong> provision to coordinate other benefits.</text>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>The order of benefit determination rules determine whether <strong>This plan</strong> is a <strong>Primary plan</strong> or <strong>Secondary plan</strong> when the individual has health care coverage under more than one <strong>Plan</strong>.</text>
+      <text>When <strong>This plan</strong> is primary, it determines payment for its benefits first before those of any other <strong>Plan</strong> without considering any other <strong>Plan’s</strong> benefits. When <strong>This plan</strong> is secondary, it determines its benefits after those of another <strong>Plan</strong> and may reduce the benefits it pays so that all <strong>Plan</strong> benefits do not exceed 100% of the total <strong>Allowable expense</strong>.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text><strong>Allowable expense</strong> is a health care expense, including deductibles, coinsurance and copayments, that is covered at least in part by any <strong>Plan</strong> covering the individual. When a <strong>Plan</strong> provides benefits in the form of services, the reasonable cash value of each service will be considered an <strong>Allowable expense</strong> and a benefit paid. An expense that is not covered by any <strong>Plan</strong> covering the individual is not an <strong>Allowable expense</strong>. In addition, any expense that a provider by law or in accordance with a contractual agreement is prohibited from charging a covered individual is not an <strong>Allowable expense</strong>.</text>
+      <text>The following are examples of expenses that are not Allowable expenses:</text>
+      <para>
+        <num>(1)</num>
+        <text>The difference between the cost of a semi private hospital room and a private hospital room is not an <strong>Allowable expense</strong>, unless one of the <strong>Plans</strong> provides coverage for private hospital room expenses.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>If an individual is covered by 2 or more <strong>Plans</strong> that compute their benefit payments on the basis of usual and customary fees or relative value schedule reimbursement methodology or other similar reimbursement methodology, any amount in excess of the highest reimbursement amount for a specific benefit is not an <strong>Allowable expense</strong>.</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>If an individual is covered by 2 or more <strong>Plans</strong> that provide benefits or services on the basis of negotiated fees, an amount in excess of the highest of the negotiated fees is not an <strong>Allowable expense</strong>.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>If an individual is covered by one <strong>Plan</strong> that calculates its benefits or services on the basis of usual and customary fees or relative value schedule reimbursement methodology or other similar reimbursement methodology and another <strong>Plan</strong> that provides its benefits or services on the basis of negotiated fees, the <strong>Primary plan’s</strong> payment arrangement shall be the <strong>Allowable expense</strong> for all <strong>Plans</strong>. However, if the provider has contracted with the <strong>Secondary plan</strong> to provide the benefit or service for a specific negotiated fee or payment amount that is different than the <strong>Primary plan’s</strong> payment arrangement, and if the provider’s contract permits, the negotiated fee or payment shall be the <strong>Allowable expense</strong> used by the <strong>Secondary plan</strong> to determine its benefits.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>The amount of any benefit reduction by the <strong>Primary plan</strong> because a covered individual has failed to comply with the <strong>Plan</strong> provisions is not an <strong>Allowable expense</strong>. Examples of these types of plan provisions include second surgical opinions, precertification of admissions, and preferred provider arrangements.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text><strong>Closed panel plan</strong> is a <strong>Plan</strong> that provides health care benefits to covered individuals primarily in the form of services through a panel of providers that have contracted with or are employed by the <strong>Plan</strong>, and that excludes coverage for services provided by other providers, except in cases of emergency or referral by a panel member.</text>
+    </para>
+    <para>
+      <num>F.</num>
+      <text><strong>Custodial parent </strong>is the parent awarded custody by a court decree or, in the absence of a court decree, is the parent with whom the child resides more than one half of the calendar year excluding any temporary visitation.</text>
+    </para>
+    <para>
+      <num>G.</num>
+      <text><strong>Intensive care policy</strong> is a health insurance policy that (1) is individually underwritten, (2) is guaranteed renewable, (3) provides benefits only for treatment received in the specifically designated facility of a hospital that provides the highest level of care and is restricted to patients who are physically and critically ill or injured, and (4) does not provide benefits on an expense-incurred basis.</text>
+    </para>
+    <para>
+      <num>H.</num>
+      <text><strong>Specified disease policy</strong> is a health insurance policy that (1) is individually underwritten; (2) is guaranteed renewable; (3) provides benefits only for (a) a disease or diseases specified in the policy or for a treatment unique to a specified disease or diseases; or (b) additional benefits for a disease or diseases specified in the policy or for treatment unique to a specified disease or diseases; and (4) does not provide benefits on an expense-incurred basis.</text>
+    </para>
+    <aftertext>
+      <strong>ORDER OF BENEFIT DETERMINATION RULES</strong>
+    </aftertext>
+    <aftertext>When an individual is covered by two or more <strong>Plans</strong>, the rules for determining the order of benefit payments are as follows:</aftertext>
+    <para>
+      <num proof="done">A.</num>
+      <text>The <strong>Primary plan</strong> pays or provides its benefits according to its terms of coverage and without regard to the benefits of under any other <strong>Plan</strong>.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>(1) Except as provided in Paragraph (2), a <strong>Plan</strong> that does not contain a coordination of benefits provision that is consistent with this regulation is always primary unless the provisions of both <strong>Plans</strong> state that the complying plan is primary.</text>
+      <para>
+        <num proof="done">(2)</num>
+        <text>Coverage that is obtained by virtue of membership in a group that is designed to supplement a part of a basic package of benefits and provides that this supplementary coverage shall be excess to any other parts of the <strong>Plan</strong> provided by the contract holder. Examples of these types of situations are major medical coverages that are superimposed over base plan hospital and surgical benefits, and insurance type coverages that are written in connection with a <strong>Closed panel plan</strong> to provide out-of-network benefits.</text>
+      </para>
+    </para>
+    <para>
+      <num>C.</num>
+      <text>A <strong>Plan</strong> may consider the benefits paid or provided by another <strong>Plan</strong> in calculating payment of its benefits only when it is secondary to that other <strong>Plan</strong>.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Each <strong>Plan</strong> determines its order of benefits using the first of the following rules that apply:</text>
+      <para>
+        <num>(1)</num>
+        <text>Non-Dependent or Dependent. The <strong>Plan</strong> that covers the individual other than as a dependent, for example as an employee, member, policyholder, subscriber or retiree is the <strong>Primary plan</strong> and the <strong>Plan </strong>that covers the individual as a dependent is the <strong>Secondary plan</strong>. However, if the individual is a Medicare beneficiary and, as a result of federal law, Medicare is secondary to the <strong>Plan</strong> covering the individual as a dependent; and primary to the <strong>Plan</strong> covering the individual as other than a dependent (e.g. a retired employee); then the order of benefits between the two <strong>Plans</strong> is reversed so that the <strong>Plan</strong> covering the individual as an employee, member, policyholder, subscriber or retiree is the <strong>Secondary plan</strong> and the other <strong>Plan</strong> is the <strong>Primary plan</strong>.</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>Dependent Child Covered Under More Than One Plan. Unless there is a court decree stating otherwise, when a dependent child is covered by more than one <strong>Plan</strong> the order of benefits is determined as follows:</text>
+        <para>
+          <num>(a)</num>
+          <text>For a dependent child whose parents are married or are living together, whether or not they have ever been married:</text>
+          <text>• The <strong>Plan</strong> of the parent whose birthday falls earlier in the calendar year is the <strong>Primary plan</strong>; or</text>
+          <text>• If both parents have the same birthday, the <strong>Plan</strong> that has covered the parent the longest is the <strong>Primary plan</strong>.</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>For a dependent child whose parents are divorced or separated or not living together, whether or not they have ever been married:</text>
+          <para>
+            <num>(i)</num>
+            <text>If a court decree states that one of the parents is responsible for the dependent child’s health care expenses or health care coverage and the <strong>Plan</strong> of that parent has actual knowledge of those terms, that <strong>Plan</strong> is primary. This rule applies to plan years commencing after the <strong>Plan</strong> is given notice of the court decree;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>If a court decree states that both parents are responsible for the dependent child’s health care expenses or health care coverage, the provisions of Subparagraph (a) above shall determine the order of benefits;</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>If a court decree states that the parents have joint custody without specifying that one parent has responsibility for the health care expenses or health care coverage of the dependent child, the provisions of Subparagraph (a) above shall determine the order of benefits; or</text>
+          </para>
+          <para>
+            <num>(iv)</num>
+            <text>If there is no court decree allocating responsibility for the dependent child’s health care expenses or health care coverage, the order of benefits for the child are as follows:</text>
+            <text>* The <strong>Plan</strong> covering the <strong>Custodial parent</strong>;</text>
+            <text>* The <strong>Plan</strong> covering the spouse of the <strong>Custodial parent</strong>;</text>
+            <text>* The <strong>Plan</strong> covering the <strong>non-custodial parent</strong>; and then</text>
+            <text>* The <strong>Plan</strong> covering the spouse of the <strong>non-custodial parent</strong>.</text>
+          </para>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>For a dependent child covered under more than one <strong>Plan</strong> of individuals who are not the parents of the child, the provisions of Subparagraph (a) or (b) above shall determine the order of benefits as if those individuals were the parents of the child.</text>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>For a dependent child who has coverage under either or both of their parents’ plans and also has their own coverage as a dependent under a spouse’s plan, the rule in Paragraph (5) below applies.</text>
+        </para>
+        <para>
+          <num>(e)</num>
+          <text>In the event the dependent child’s coverage under their spouse’s plan began on the same date as the dependent child’s coverage under either or both of their parents’ plans, the other of benefits shall be determined by applying the birthday rule in Subparagraph (a) above to the dependent child’s parent(s) and the dependent child’s spouse.</text>
+        </para>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>Active Employee or Retired or Laid-off Employee. The <strong>Plan</strong> that covers an individual as an active employee, that is, an employee who is neither laid off nor retired, is the <strong>Primary plan</strong>. The <strong>Plan</strong> covering that same individual as a retired or laid-off employee is the <strong>Secondary plan</strong>. The same would hold true if an individual is a dependent of an active employee and that same individual is a dependent of a retired or laid-off employee. If the other <strong>Plan</strong> does not have this rule, and as a result, the <strong>Plans</strong> do not agree on the order of benefits, this rule is ignored. This rule does not apply if the rule labeled D(1) can determine the order of benefits.</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>COBRA or State Continuation Coverage. If an individual whose coverage is provided pursuant to COBRA or under a right of continuation provided by state or other federal law is covered under another <strong>Plan</strong>, the <strong>Plan</strong> covering the individual as an employee, member, subscriber, or retiree or covering the individual as a dependent of an employee, member, subscriber, or retiree is the <strong>Primary plan</strong> and the COBRA or state or other federal continuation coverage is the <strong>Secondary plan</strong>. If the other <strong>Plan</strong> does not have this rule, and as a result, the <strong>Plans</strong> do not agree on the order of benefits, this rule is ignored. This rule does not apply if the rule labeled D(1) can determine the order of benefits.</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>(a) Longer or Shorter Length of Coverage. The <strong>Plan</strong> that covered the individual as an employee, member, policyholder, subscriber, or retiree longer is the <strong>Primary plan</strong> and the <strong>Plan</strong> that covered the individual the shorter period of time is the <strong>Secondary plan</strong>.</text>
+        <para>
+          <num proof="done">(b)</num>
+          <text>To determine the length of time an individual has been covered under a plan, two successive plans shall be treated as one if the covered individual was eligible under the second plan within 24 hours after coverage under the first plan ended.</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>The start of a new plan does not include:</text>
+          <para>
+            <num>(i)</num>
+            <text>A change in the amount or scope of a plan’s benefits;</text>
+          </para>
+          <para>
+            <num>(ii)</num>
+            <text>A change in the entity that pays, provides, or administers the plans’ benefits; or</text>
+          </para>
+          <para>
+            <num>(iii)</num>
+            <text>A change from one type of plan to another, such as, from a single employer plan to a multiple employer plan</text>
+          </para>
+        </para>
+        <para>
+          <num>(d)</num>
+          <text>The individual's length of time covered under a plan is measured from the individual's first date of coverage under that plan. If that date is not readily available for a group plan, the date the individual first became a member of the group shall be used as the date from which to determine the length of time the individual's coverage under the present plan has been in force.</text>
+        </para>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>If the preceding rules do not determine the order of benefits, the <strong>Allowable expenses</strong> shall be shared equally between the <strong>Plans</strong> meeting the definition of <strong>Plan</strong>. In addition, <strong>This plan</strong> will not pay more than it would have paid had it been the <strong>Primary plan</strong>.</text>
+      </para>
+    </para>
+    <aftertext>
+      <strong>EFFECT ON THE BENEFITS OF THIS PLAN</strong>
+    </aftertext>
+    <para>
+      <num proof="done">A.</num>
+      <text>When <strong>This plan</strong> is secondary, it may reduce its benefits so that the total benefits paid or provided by all <strong>Plans</strong> during a plan year are not more than the total <strong>Allowable expenses</strong>. In determining the amount to be paid for any claim, the <strong>Secondary plan</strong> will calculate the benefits it would have paid in the absence of other health care coverage and apply that calculated amount to any <strong>Allowable expense</strong> under its <strong>Plan</strong> that is unpaid by the <strong>Primary plan</strong>. The <strong>Secondary plan</strong> may then reduce its payment by the amount so that, when combined with the amount paid by the <strong>Primary plan</strong>, the total benefits paid or provided by all <strong>Plans</strong> for the claim do not exceed the total <strong>Allowable expense</strong> for that claim. In addition, the <strong>Secondary plan</strong> shall credit to its plan deductible any amounts it would have credited to its deductible in the absence of other health care coverage.</text>
+    </para>
+    <para>
+      <num>B.</num>
+      <text>If a covered individual is enrolled in two or more <strong>Closed panel plans</strong> and if, for any reason, including the provision of service by a non-panel provider, benefits are not payable by one <strong>Closed panel plan</strong>, <strong>COB</strong> shall not apply between that <strong>Plan</strong> and other <strong>Closed panel plans</strong>.</text>
+    </para>
+    <aftertext>
+      <strong>RIGHT TO RECEIVE AND RELEASE NEEDED INFORMATION</strong>
+    </aftertext>
+    <aftertext>Certain facts about health care coverage and services are needed to apply these <strong>COB</strong> rules and to determine benefits payable under <strong>This plan</strong> and other <strong>Plans</strong>. [Insert name of carrier] may get the facts it needs from or give them to other organizations or individuals for the purpose of applying these rules and determining benefits payable under <strong>This plan</strong> and other <strong>Plans</strong> covering the individual claiming benefits. [Insert name of carrier] need not tell, or get the consent of, any individual to do this. Each individual claiming benefits under <strong>This plan</strong> must give [insert name of carrier] any facts it needs to apply those rules and determine benefits payable.</aftertext>
+    <aftertext>
+      <strong>FACILITY OF PAYMENT</strong>
+    </aftertext>
+    <aftertext>A payment made under another <strong>Plan</strong> may include an amount that should have been paid under <strong>This plan</strong>. If it does, [insert name of carrier] may pay that amount to the organization that made that payment. That amount will then be treated as though it were a benefit paid under <strong>This plan</strong>. [Insert name of carrier] will not have to pay that amount again. The term “payment made” includes providing benefits in the form of services, in which case “payment made” means the reasonable cash value of the benefits provided in the form of services.</aftertext>
+    <aftertext>
+      <strong>RIGHT OF RECOVERY</strong>
+    </aftertext>
+    <aftertext>If the amount of the payments made by [insert name of carrier] is more than it should have paid under this <strong>COB</strong> provision, it may recover the excess from one or more of the individuals it has paid or for whom it has paid; or any other individual or organization that may be responsible for the benefits or services provided for the covered individual. The “amount of the payments made” includes the reasonable cash value of any benefits provided in the form of services.</aftertext>
+    <annotations>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+    </annotations>
+  </section>
+  <annotations>
+    <annotation managed="false" type="Authority" dest="container">Insurance Article, §§<cite doc="Md. Code" path="gin|2-109">2-109</cite>(a)(<cite doc="Md. Code" path="gin|1">1</cite>) and <cite doc="Md. Code" path="gin|15-104">15-104</cite>; Health-General, §19-713.1, Annotated Code of Maryland</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07">Effective date: January 7, 2027 (53:26 Md. R. 1423)</annotation>
+  </annotations>
+  <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-181-F" target-path="31|10|53" type="History" display="false"/>
+</container>

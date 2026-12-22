@@ -312,7 +312,7 @@
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.04" type="History" display="false"/>
     </annotations>
   </section>
-  <section>
+  <section cache:ref-path="10|44|01|.05">
     <prefix>Regulation</prefix>
     <num>.05</num>
     <heading>Qualifications for General Duties Expanded Function Dental Assistants.</heading>
@@ -337,7 +337,19 @@
       </para>
       <para>
         <num>(5)</num>
-        <text>Have successfully completed a Board-approved course of at least 60 hours related to Maryland general duties EFDA which shall include at least 15 hours of in-person hands-on clinical training apart from the in-person hands-on clinical training required by <cite path="|10|44|01|.18|A.|(2)">Regulation .18A(2) of this chapter</cite>.</text>
+        <text>Have successfully completed a Board-approved course of at least 60 hours related to Maryland general duties EFDA which shall include at least:</text>
+        <para>
+          <num>(a)</num>
+          <text>Fifteen hours of in-person hands-on clinical training in addition to the in-person hands-on clinical training required by <cite path="|10|44|01|.18|A.|(1)">Regulation .18A(1) of this chapter</cite>;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Five hours of in-person instruction in addition to the in-person hands-on clinical training required by <cite path="10|44|01|.05|A.|(5)|(a)">§A(5)(a) of this regulation</cite>; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Thirty-four hours of didactic instruction which may be in-person or online;</text>
+        </para>
       </para>
       <para>
         <num>(6)</num>
@@ -418,6 +430,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.05" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.05" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="10|44|01|.06">
@@ -461,10 +474,14 @@
       </para>
       <para>
         <num>(2)</num>
-        <text>Contain a raised embossed school seal or institution seal; and</text>
+        <text>Identify the course and the Board’s course identification code and number;</text>
       </para>
       <para>
         <num>(3)</num>
+        <text>Contain a school seal or institution seal; and</text>
+      </para>
+      <para>
+        <num>(4)</num>
         <text>Contain the original signature of either:</text>
         <para>
           <num>(a)</num>
@@ -498,6 +515,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.06" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.06" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="10|44|01|.07">
@@ -525,7 +543,19 @@
       </para>
       <para>
         <num>(5)</num>
-        <text>Have successfully completed a Board-approved course of at least 35 hours related to Maryland orthodontic EFDA, of which at least 10 hours shall include in-person hands-on clinical training;</text>
+        <text>Have successfully completed a Board-approved course of at least 35 hours related to Maryland orthodontic EFDA, which shall include at least:</text>
+        <para>
+          <num>(a)</num>
+          <text>Ten hours of in-person hands-on clinical training;</text>
+        </para>
+        <para>
+          <num>(b)</num>
+          <text>Five hours of in-person instruction in addition to the in-person hands-on clinical training required by <cite path="10|44|01|.07|A.|(5)|(a)">§A(5)(a) of this regulation</cite>; and</text>
+        </para>
+        <para>
+          <num>(c)</num>
+          <text>Twenty hours of didactic instruction which may be in-person or online.;</text>
+        </para>
       </para>
       <para>
         <num>(6)</num>
@@ -606,6 +636,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.07" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.07" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="10|44|01|.08">
@@ -649,10 +680,14 @@
       </para>
       <para>
         <num>(2)</num>
-        <text>Contain a raised embossed school seal or institution seal; and</text>
+        <text>Identify the course and the Board’s course identification code and number;</text>
       </para>
       <para>
         <num>(3)</num>
+        <text>Contain a school seal or institution seal; and</text>
+      </para>
+      <para>
+        <num>(4)</num>
         <text>Contain the original signature of either:</text>
         <para>
           <num>(a)</num>
@@ -686,6 +721,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.08" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.08" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -868,7 +904,7 @@
         </para>
         <para>
           <num>(d)</num>
-          <text>Provides proof of completion of 15 hours of dental assisting continuing education from Board-approved courses of which 3 hours shall be in infection control as provided in <cite path="|10|44|01|.16">Regulation .16 of this chapter</cite>; and</text>
+          <text>Provides proof of completion of 15 hours of dental assisting continuing education from Board-approved courses of which 3 hours shall be in infection control in accordance with <cite path="|10|44|01|.16">Regulation .16 of this chapter</cite>; an</text>
         </para>
         <para>
           <num>(e)</num>
@@ -894,6 +930,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.12" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.12" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -937,7 +974,7 @@
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.15" type="History" display="false"/>
     </annotations>
   </section>
-  <section>
+  <section cache:ref-path="10|44|01|.16">
     <prefix>Regulation</prefix>
     <num>.16</num>
     <heading>Continuing Education.</heading>
@@ -955,14 +992,55 @@
     </para>
     <para>
       <num>B.</num>
-      <text>A clock hour constitutes 1 hour of continuing education.</text>
+      <text>The 15 hours of Board-approved continuing education described in <cite path="10|44|01|.16|A.|(1)">§A(1) of this regulation</cite> shall include at least 5 hours of in-person hands-on clinical training.</text>
     </para>
     <para>
       <num>C.</num>
-      <text>Certificate holders shall have a 2-year period to complete the required continuing education in the 2-year period preceding the expiration date of the immediately preceding certificate.</text>
+      <text>An orthodontic EFDA or a general duties EFDA may complete more than one Board-approved continuing education course to satisfy the continuing education requirements.</text>
+    </para>
+    <para>
+      <num>D.</num>
+      <text>Only continuing education courses offered by the following organizations satisfy the continuing education requirements of this chapter:</text>
+      <para>
+        <num>(1)</num>
+        <text>A U.S. Department of Labor Job Corps dental assisting program;</text>
+      </para>
+      <para>
+        <num>(2)</num>
+        <text>A dental assisting program located within an institution of postsecondary education that is accredited by an accrediting institution recognized by the U.S. Department of Education;</text>
+      </para>
+      <para>
+        <num>(3)</num>
+        <text>A dental assisting program that is located within a high school and is recognized by an accrediting body recognized by the U.S. Department of Education or the high school accrediting body of a state;</text>
+      </para>
+      <para>
+        <num>(4)</num>
+        <text>A dental assisting program that is accredited by the Council on Dental Accreditation, or a successor organization;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>A dental assisting course or program offered by the Dale Foundation, an affiliate of the Dental Assisting National Board, or any successor entity;</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>An orthodontic dental assisting course or program offered by the Trapezio Orthodontic Assistant Training Solutions, or any successor entity; or</text>
+      </para>
+      <para>
+        <num>(7)</num>
+        <text>State-based dental professional societies affiliated with national dental organizations.</text>
+      </para>
+    </para>
+    <para>
+      <num>E.</num>
+      <text>A clock hour constitutes 1 hour of continuing education.</text>
+    </para>
+    <para>
+      <num>F.</num>
+      <text>The period for completing continuing education requirements extends for a 2-year period from October 1 through September 30 of the second year following the effective date of the certificate.</text>
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.16" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.16" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="10|44|01|.17">
@@ -1023,18 +1101,14 @@
     <heading>Requirements for Board-Approved Courses.</heading>
     <para>
       <num>A.</num>
-      <text>General Duties EFDA. The course identified in <cite path="|10|44|01|.05|A.|(5)">Regulation .05A(5) of this chapter</cite> shall include at a minimum, the following:</text>
+      <text>General Duties EFDA. The course identified in <cite path="|10|44|01|.05|A.|(5)">Regulation .05A(5) of this chapter</cite> shall include at a minimum, 6 hours of instruction on nitrous oxide monitoring which shall include:</text>
       <para>
         <num>(1)</num>
-        <text>6 hours of instruction on nitrous oxide monitoring;</text>
+        <text>Two hours of in-person hands-on clinical training, including the direct observation of the performance of procedures; and</text>
       </para>
       <para>
         <num>(2)</num>
-        <text>2 hours of in-person hands-on clinical training, including the direct observation of the performance of procedures; and</text>
-      </para>
-      <para>
-        <num>(3)</num>
-        <text>4 hours of didactic training, including at least the following subjects:</text>
+        <text>Four hours of didactic in-person classroom training, including at least the following subjects:</text>
         <para>
           <num>(a)</num>
           <text>The history, philosophy, and psychology of nitrous oxide minimal sedation;</text>
@@ -1106,11 +1180,19 @@
       </para>
       <para>
         <num>(3)</num>
-        <text>A dental assisting program that is located within a high school and is recognized by an accrediting body recognized by the U.S. Department of Education or the high school accrediting body of a state, or</text>
+        <text>A dental assisting program that is located within a high school and is recognized by an accrediting body recognized by the U.S. Department of Education or the high school accrediting body of a state;</text>
       </para>
       <para>
         <num>(4)</num>
-        <text>A dental assisting program that is accredited by the Council on Dental Accreditation, or a successor organization.</text>
+        <text>A dental assisting program that is accredited by the Council on Dental Accreditation, or a successor organization;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>A dental assisting course or program offered by the Dale Foundation, an affiliate of the Dental Assisting National Board, or any successor entity; or</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>An orthodontic dental assisting course or program offered by the Trapezio Orthodontic Assistant Training Solutions, or any successor entity.</text>
       </para>
     </para>
     <para>
@@ -1130,15 +1212,24 @@
       </para>
       <para>
         <num>(3)</num>
-        <text>A dental assisting program that is located within a high school and is recognized by an accrediting body recognized by the U.S. Department of Education or the high school accrediting body of a state; or</text>
+        <text>A dental assisting program that is located within a high school and is recognized by an accrediting body recognized by the U.S. Department of Education or the high school accrediting body of a state;</text>
       </para>
       <para>
         <num>(4)</num>
-        <text>A dental assisting program that is accredited by the Council on Dental Accreditation, or a successor organization.</text>
+        <text>A dental assisting program that is accredited by the Council on Dental Accreditation, or a successor organization;</text>
+      </para>
+      <para>
+        <num>(5)</num>
+        <text>A dental assisting course or program offered by the Dale Foundation, an affiliate of the Dental Assisting National Board, or any successor organization; or</text>
+      </para>
+      <para>
+        <num>(6)</num>
+        <text>An orthodontic dental assisting course or program offered by the Trapezio Orthodontic Assistant Training Solutions, or any successor entity.</text>
       </para>
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.18" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.18" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -1179,7 +1270,7 @@
     <heading>Assessment of Board-Approved Courses.</heading>
     <para>
       <num>A.</num>
-      <text>At least once every calendar year, each Board-approved orthodontic EFDA course and each Board-approved general duties EFDA course shall be assessed by a dentist licensed in the State other than the dentist who is the instructor.</text>
+      <text>Every August, each Board-approved orthodontic EFDA course and each Board-approved general duties EFDA course shall be assessed by a dentist licensed in the State other than the dentist who is the instructor or sponsor.</text>
     </para>
     <para>
       <num>B.</num>
@@ -1215,6 +1306,7 @@
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.20" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.20" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -1315,10 +1407,15 @@
     </para>
     <para>
       <num>B.</num>
+      <text>The intraoral procedures that a general duties EFDA may perform set forth in <cite path="10|44|01|.22|A.">§A of this regulation</cite> shall be performed under the direct supervision of a dentist licensed in the State.</text>
+    </para>
+    <para>
+      <num>C.</num>
       <text>In addition to the intraoral procedures set forth in <cite path="10|44|01|.22|A.">§A of this regulation</cite>, a general duties EFDA may perform the intraoral procedures of level one dental assistant set forth in <cite path="|10|44|01|.03|B.">Regulation .03B of this chapter</cite> if performed in accordance with the requirements of <cite path="|10|44|01|.03|C.">Regulation .03C of this chapter</cite>.</text>
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.22" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.22" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -1403,10 +1500,15 @@
     </para>
     <para>
       <num>B.</num>
+      <text>The intraoral procedures that an orthodontic EFDA may perform set forth in <cite path="10|44|01|.24|A.">§A of this regulation</cite> shall be performed under the direct supervision of a dentist licensed in the State.</text>
+    </para>
+    <para>
+      <num>C.</num>
       <text>In addition to the intraoral procedures set forth in <cite path="10|44|01|.24|A.">§A of this regulation</cite>, an orthodontic EFDA may perform the intraoral procedures of a level one dental assistant set forth in <cite path="|10|44|01|.03|B.">Regulation .03B of this chapter</cite> if performed in accordance with the requirements of <cite path="|10|44|01|.03|C.">Regulation .03C of this chapter</cite>.</text>
     </para>
     <annotations>
       <annotation app="2026-08-31" doc="Maryland Register, Volume 53, Issue 17" eff="2026-08-31" path="regulations|final|25-178-F" target-path="10|44|01|.24" type="History" display="false"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-192-F" target-path="10|44|01|.24" type="History" display="false"/>
     </annotations>
   </section>
   <section>
@@ -1644,5 +1746,16 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2016-06-06"><cite path="|10|44|01|.05|A.">Regulation .05A</cite> amended effective June 6, 2016 (43:11 Md. R. 634)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="1998-08-24"><cite path="|10|44|01|.07">Regulation .07</cite> amended effective August 24, 1998 (25:17 Md. R. 1360)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-08-31" discontinuity="true">Existing Regulations <cite path="|10|44|01|.01">.01</cite>—<cite path="|10|44|01|.08">.08</cite> repealed and new Regulations <cite path="|10|44|01|.01">.01</cite>—<cite path="|10|44|01|.30">.30</cite> adopted effective August 31, 2026 (53:17 Md. R. 710)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.05|A.">Regulation .05A</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.06|C.">Regulation .06C</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.07|A.">Regulation .07A</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.08|C.">Regulation .08C</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.12|B.">Regulation .12B</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.16">Regulation .16</cite> B—D adopted effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.16|F.">Regulation .16F</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.18|A.">Regulation .18A</cite>, C, E amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.20|A.">Regulation .20A</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.22">Regulation .22</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|44|01|.24">Regulation .24</cite> amended effective January 7, 2027 (53:26 Md. R. 1421)</annotation>
   </annotations>
 </container>

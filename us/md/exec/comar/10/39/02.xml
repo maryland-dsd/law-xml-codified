@@ -911,13 +911,17 @@
           <text>Requirement to submit a written plan of correction in accordance with <cite path="10|39|02|.09|B.">§B of this regulation</cite>.</text>
         </para>
       </para>
+      <para>
+        <num>(3)</num>
+        <text>Site Visit. The Board may conduct an announced or unannounced site visit to an approved program to determine whether deficiencies were corrected in accordance with a plan of correction.</text>
+      </para>
     </para>
     <para>
       <num>B.</num>
       <text>Written Plan of Correction.</text>
       <para>
         <num>(1)</num>
-        <text>A training program shall submit a written plan of correction after 30 calendar days of the date of the notice of deficiencies unless granted an extension by the Board for good cause.</text>
+        <text>A training program shall submit a written plan of correction no later than 30 calendar days after the date of the notice of deficiencies unless granted an extension by the Board for good cause.</text>
       </para>
       <para>
         <num>(2)</num>
@@ -990,6 +994,7 @@
     </para>
     <annotations>
       <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|02" type="History"/>
+      <annotation app="2027-01-07" doc="Maryland Register, Volume 53, Issue 26" eff="2027-01-07" path="regulations|final|26-191-F" target-path="10|39|02|.09" type="History" display="false"/>
     </annotations>
   </section>
   <section cache:ref-path="10|39|02|.10">
@@ -1184,6 +1189,7 @@
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2018-07-02"><cite path="|10|39|02|.05|A.">Regulation .05A</cite> amended effective July 2, 2018 (45:13 Md. R. 667)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2005-11-07"><cite path="|10|39|02|.07|B.">Regulation .07B</cite> amended effective November 7, 2005 (32:22 Md. R. 1756)</annotation>
     <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2026-06-08" discontinuity="true">Chapter revised as an emergency provision effective April 3, 2026 (53:9 Md. R. 411); amended permanently effective June 8, 2026 (53:11 Md. R. 484)</annotation>
+    <annotation managed="false" type="History" subtype="Administrative History" dest="container" effective="2027-01-07"><cite path="|10|39|02|.09|A.">Regulation .09A</cite>, B amended effective January 7, 2027 (53:26 Md. R. X)</annotation>
   </annotations>
   <annotation app="2026-06-08" doc="Maryland Register, Volume 53, Issue 11" eff="2026-06-08" path="regulations|final|26-016-F" target-path="10|39|02" type="History"/>
 </container>
